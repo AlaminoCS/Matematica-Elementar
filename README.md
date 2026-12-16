@@ -30,15 +30,40 @@ Assim como todas as coisas, os números podem também ser divididos em conjuntos
 Comecemos com sua contextualização. Qual é o conceito primitivo de conjunto. O conceito primitivo diz simplesmente que é uma coleção. Um conjunto é um  agrupamento de objetos. Os objetos que são foco do nosso estudo pode ser qualquer coisa. Flores, animais, pessoas, o importante é que esses elementos tenham algo em comum de modo que possam pertencer a um determinado conjunto. Portanto, se analisarmos flores provenientes de um determinado município, estaremos falando de um conjunto de flores. Flores, essas que serão conhecidas como elementos de um conjunto. Portanto:
 
 - **Conceito primitivo:** sentido usual da coleção
-- **Definição:** um conjunto é todo agrupamento de "objetos", cujos componentes tem alguma característica em comum.
+- **Definição:** um conjunto é todo agrupamento de "objetos", cujos componentes ou elementos tem alguma característica em comum.
 - Os objetos que constituem um conjunto são chamados de elementos do conjunto.
 - Os conjuntos, matematicamente falando, são indicados, em geral, pelas letras maiúsculas do nosso alfabeto e seus elementos pelas letras minúsculas ou algarismos.
 
 Logo, o nome do conjunto será representado por letras maiúsculas e seus elementos, se forem letras, deverão ser representadas por letras minúsculas separadas por vírgulas e dentro de chaves.
 
 
-```math
+```
 A = {a, b, c, d, e}
 ```
+
+### Tema 2 - Definição de conjunto
+
+Existem vários tipos de conjuntos: músicos, flores, animais e números. Os conjuntos numéricos são representado por meio do [**Diagrama de Venn**](https://pt.wikipedia.org/wiki/Diagrama_de_Venn) e são capazes de realizar diversas operações como:
+
+- relações de pertinência
+- uniões
+- intersecções
+- complementações
+
+De acordo com a Teoria dos Números, existem 6 conjuntos numéricos:
+- Conjunto dos números naturais `ℕ`
+- inteiros `ℤ`
+- racionais `ℚ`
+- irracionais `𝕀`
+- reais `ℝ`
+- complexos `ℂ`
+
+Vamos instrumentalizar os conhecimentos de modo que possamos entender corretamente o que vem a ser um conjunto e coo fazer operações com dois ou mais conjuntos. Comecemos pelo **notação de conjuntos** que consiste em escrever os elementos separados por vírgulas e entre chaves. Por exemplo, na expressão "Dado o conjunto A, cujos elementos são as vogais do alfabeto" podemos indicar da seguinte maneira.
+
+```
+A = {a, e, i, o, u}
+```
+
+Desse modo, temos que o nome do conjunto é representado pela letra `A` maiúscula, o conjunto é representado pelas chaves `{` e `}` e os elementos é indicado pelas letras `a`, `e`, `i`, `o` e `u` em minúsculo e separados por vírgulas.
 
 
