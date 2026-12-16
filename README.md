@@ -88,5 +88,24 @@ Vamos a outro exemplo. Dado o conjunto B, cujos elementos são algarismos numér
 
 #### Subconjunto
 A partir do momento que temos um conceito bem formado do que é um **conjunto** podemos dizer que um **subconjunto** é uma parte de um **conjunto**. 
-Logo, se temos um conjuntos `B` constituído de vogais e um conjunto `A` constituído de um único elemento que tem a letra `i` pode-se dizer que o conjunto `A` é **subconjunto** do conjunto de `B` visto que **todos** os elementos do conjunto `A` também são elementos do conjunto `B`. E para expressar a relação existente entre um conjunto e seus subconjuntos existe a relação de inclusão que utiliza o símbolo `⊂` para **"inclusão"** ou **"está contido"** e o símbolo de `⊄` para **"não inclusão"** ou **"não está contido"**.
+Logo, se temos um conjuntos `B` constituído de vogais e um conjunto `A` constituído de um único elemento que tem a letra `i` pode-se dizer que o conjunto `A` é **subconjunto** do conjunto de `B` visto que **todos** os elementos do conjunto `A` também são elementos do conjunto `B`. 
+
+E para expressar a relação existente entre um conjunto e seus subconjuntos existe a relação de inclusão que utiliza o símbolo `⊂` para **"inclusão"** ou **"está contido"** e o símbolo de `⊄` para **"não inclusão"** ou **"não está contido"**. De tal modo que se usarmos a expressão "o conjunto `A` está contido `⊂` em conjunto `B`", podemos usar a fórmula `A ⊂ B`. Da mesma forma, se usarmos a expressão "o conjunto `A` não está contido `⊄` em conjunto `B`", podemos usar a fórmula `A ⊄ B`. Ou ainda, podemos dizer que o conjunto **à esquerda** está, ou não, contido no conjunto **à direita** do sinal. 
+
+Vamos a um exemplo. Dado que um conjunto `A` contém os elementos `a`, `b` e `c` e o conjunto `B` contém os elementos `a`, `b`, `c`, `d` e `e` então temos:
+
+```
+A = {a, b, c}
+B = {a, b, c, d, e}
+```
+
+Portanto, verifica-se que `A` está contido `⊂` em `B`
+```
+A ⊂ B
+```
+
+Mas `B` não está contido `⊄` em `A`
+```
+B ⊄ A
+```
 
