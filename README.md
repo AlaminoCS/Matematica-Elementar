@@ -33,3 +33,10 @@ Comecemos com sua contextualização. Qual é o conceito primitivo de conjunto. 
 - **Definição:** um conjunto é todo agrupamento de "objetos", cujos componentes tem alguma característica em comum.
 - Os objetos que constituem um conjunto são chamados de elementos do conjunto.
 - Os conjuntos, matematicamente falando, são indicados, em geral, pelas letras maiúsculas do nosso alfabeto e seus elementos pelas letras minúsculas ou algarismos.
+
+Logo, o nome do conjunto será representado por letras maiúsculas e seus elementos, se forem letras, deverão ser representadas por letras minúsculas separadas por vírgulas e dentro de chaves.
+
+```
+A = {a, b, c, d, e}
+```
+
