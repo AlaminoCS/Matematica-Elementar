@@ -126,3 +126,4 @@ Vamos imaginar um novo conjunto `C` com os elementos `1`, `3` e `5` e portanto `
 ```
 C = {x ∈ A | x é ímpar }
 ```
+![Subconjunto definido por uma propriedade](https://res.cloudinary.com/uvew14n3/image/upload/v1797447945/dd8ec79203686226608a73d16554ca26.png)
