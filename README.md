@@ -90,10 +90,16 @@ flowchart TB
 #### Relação de pertinência
 Se nós queremos representar que um determinado elemento **pertence** ou não a um conjunto, teremos que usar símbolos de modo que a representação da **pertinência** é o símbolo `∈`. Já a representação de **não pertinência** é feita através do símbolo `∉`.
 
+Por exemplo, dado o conjunto A, cujos elementos são as vogais do alfabeto e são representados por `A = {a, e, i, o, u}` podemos dizer que o elemento `a` pertence `∈` ao conjunto `A` e o elemento `g` não pertence `∉` ao conjunto `A`.
 
 | Símbolo | Significado | Exemplo |
 | :---: | :--- | :---: |
-| ∈ | Pertence | 2 ∈ A |
-| ∉ | Não pertence | 7 ∉ A |
+| ∈ | Pertence | a ∈ A |
+| ∉ | Não pertence | g ∉ A |
 
+Vamos a outro exemplo. Dado o conjunto B, cujos elementos são algarismos numéricos são algarismo pares contados de 2 até 10, podemos representar através de `B = {2, 4, 6, 8, 10}` e portanto, podemos ainda afirmar que o elemento `2` pertence `∈` a `B` e o elementos `7` não pertence `∉` à `B`. 
 
+| Símbolo | Significado | Exemplo |
+| :---: | :--- | :---: |
+| ∈ | Pertence | 2 ∈ B |
+| ∉ | Não pertence | 7 ∉ B |
