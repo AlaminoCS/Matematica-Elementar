@@ -65,12 +65,35 @@ A = {a, e, i, o, u}
 
 Desse modo, temos que o nome do conjunto é representado pela letra `A` maiúscula, o conjunto é representado pelas chaves `{` e `}` e os elementos é indicado pelas letras `a`, `e`, `i`, `o` e `u` em minúsculo e separados por vírgulas. Observa-se que, como dito anteriormente, se um conjunto é formado por letras, estas devem ser representadas em minúsculo.
 
-Outra forma de se representar um conjunto, como dito anteriormente, é pelo **Diagrama de Venn**, que é a representação por meio do desenho de uma linha poligonal fechada, dentro da qual se escrevem os elementos do conjunto em qualquer ordem. Por exemplo, se desejamos representar o conjunto A, das vogais do nosso alfabeto por meio de um **Diagrama de Venn**
+Outra forma de se representar um conjunto, como dito anteriormente, é pelo **Diagrama de Venn**, que é a representação por meio do desenho de uma linha poligonal fechada, dentro da qual se escrevem os elementos do conjunto em qualquer ordem. Por exemplo, se desejamos representar o conjunto A, das vogais do nosso alfabeto por meio de um **Diagrama de Venn**. Observando abaixo, o nome do conjunto fica do lado de fora de polígono fechado e os elementos ficam dispersos em qualquer ordem dentro do polígono.
 
 ```mermaid
 flowchart TB
-    subgraph U [Universo (U)]
-        A((A = {a, e, i, o, u}))
+    subgraph A ["Conjunto A"]
+        direction LR
+        a((a))
+        e((e))
+        i((i))
+        o((o))
+        u((u))
     end
+
+    %% Estilização para simular o círculo do Diagrama de Venn
+    style A fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,rx:150,ry:150
+    style a fill:#ffffff,stroke:#1565c0
+    style e fill:#ffffff,stroke:#1565c0
+    style i fill:#ffffff,stroke:#1565c0
+    style o fill:#ffffff,stroke:#1565c0
+    style u fill:#ffffff,stroke:#1565c0
 ```
+
+#### Relação de pertinência
+Se nós queremos representar que um determinado elemento **pertence** ou não a um conjunto, teremos que usar símbolos de modo que a representação da **pertinência** é o símbolo `∈`. Já a representação de **não pertinência** é feita através do símbolo `∉`.
+
+
+| Símbolo | Significado | Exemplo |
+| :---: | :--- | :---: |
+| ∈ | Pertence | 2 ∈ A |
+| ∉ | Não pertence | 7 ∉ A |
+
 
