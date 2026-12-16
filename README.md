@@ -109,3 +109,15 @@ Mas `B` não está contido `⊄` em `A`
 B ⊄ A
 ```
 
+#### Igualdade de Conjuntos
+Dois conjuntos são iguais quando possuírem os mesmos elementos, não importando a ordem com a qual os elementos estão dispostos.
+Por exemplo, dado o conjunto `A = {1, 2, 3}` e o conjunto `B = {3, 2, 1}` são iguais e portanto `A = B`.
+
+#### Subconjunto definido por uma propriedade
+Seja o conjunto `A = {1, 2, 3, 4, 5}`, podemos afirmar que o conjunto `B = {2, 4}` é subconjuntos de `A` constituído pelos elementos de `A` que são números pares. Percebemos que `B` está contido no `A` `B ⊂ A` que  então o conjunto `B` é subconjunto de `A`. Mas veja que tem uma característica interessante, os elementos de `B` que estão contidos em `A` são os números pares a saber `2` e `4`. Veja, os elementos contidos tem uma característica específica. Logo, escrevemos essa relação da seguinte maneira:
+```
+B = {x ∈ A | x é par}
+```
+
+Vamos aprender a ler esta fórmula. O conjunto `B` é constituído pelos elementos `x` que pertencem `∈` ao conjunto `A` **tal que** `|` (a barrinha vertical `|` é lida na matemática como **tal que**) `x é par`.
+
