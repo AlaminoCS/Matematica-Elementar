@@ -36,7 +36,9 @@ Comecemos com sua contextualização. Qual é o conceito primitivo de conjunto. 
 
 Logo, o nome do conjunto será representado por letras maiúsculas e seus elementos, se forem letras, deverão ser representadas por letras minúsculas separadas por vírgulas e dentro de chaves.
 
-```
+
+```math
 A = {a, b, c, d, e}
 ```
+
 
