@@ -67,25 +67,7 @@ Desse modo, temos que o nome do conjunto é representado pela letra `A` maiúscu
 
 Outra forma de se representar um conjunto, como dito anteriormente, é pelo **Diagrama de Venn**, que é a representação por meio do desenho de uma linha poligonal fechada, dentro da qual se escrevem os elementos do conjunto em qualquer ordem. Por exemplo, se desejamos representar o conjunto A, das vogais do nosso alfabeto por meio de um **Diagrama de Venn**. Observando abaixo, o nome do conjunto fica do lado de fora de polígono fechado e os elementos ficam dispersos em qualquer ordem dentro do polígono.
 
-```mermaid
-flowchart TB
-    subgraph A ["Conjunto A"]
-        direction LR
-        a((a))
-        e((e))
-        i((i))
-        o((o))
-        u((u))
-    end
-
-    %% Estilização para simular o círculo do Diagrama de Venn
-    style A fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,rx:150,ry:150
-    style a fill:#ffffff,stroke:#1565c0
-    style e fill:#ffffff,stroke:#1565c0
-    style i fill:#ffffff,stroke:#1565c0
-    style o fill:#ffffff,stroke:#1565c0
-    style u fill:#ffffff,stroke:#1565c0
-```
+![Diagrama de Venn](https://res.cloudinary.com/uvew14n3/image/upload/f_auto,q_auto/06b0d74767f170b7a1dd104ecc2e6951)
 
 #### Relação de pertinência
 Se nós queremos representar que um determinado elemento **pertence** ou não a um conjunto, teremos que usar símbolos de modo que a representação da **pertinência** é o símbolo `∈`. Já a representação de **não pertinência** é feita através do símbolo `∉`.
@@ -103,3 +85,8 @@ Vamos a outro exemplo. Dado o conjunto B, cujos elementos são algarismos numér
 | :---: | :--- | :---: |
 | ∈ | Pertence | 2 ∈ B |
 | ∉ | Não pertence | 7 ∉ B |
+
+#### Subconjunto
+A partir do momento que temos um conceito bem formado do que é um **conjunto** podemos dizer que um **subconjunto** é uma parte de um **conjunto**. 
+Logo, se temos um conjuntos `B` constituído de vogais e um conjunto `A` constituído de um único elemento que tem a letra `i` pode-se dizer que o conjunto `A` é **subconjunto** do conjunto de `B` visto que **todos** os elementos do conjunto `A` também são elementos do conjunto `B`. E para expressar a relação existente entre um conjunto e seus subconjuntos existe a relação de inclusão que utiliza o símbolo `⊂` para **"inclusão"** ou **"está contido"** e o símbolo de `⊄` para **"não inclusão"** ou **"não está contido"**.
+
