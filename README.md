@@ -36,7 +36,6 @@ Comecemos com sua contextualização. Qual é o conceito primitivo de conjunto. 
 
 Logo, o nome do conjunto será representado por letras maiúsculas e seus elementos, se forem letras, deverão ser representadas por letras minúsculas separadas por vírgulas e dentro de chaves.
 
-
 ```
 A = {a, b, c, d, e}
 ```
@@ -64,6 +63,14 @@ Vamos instrumentalizar os conhecimentos de modo que possamos entender corretamen
 A = {a, e, i, o, u}
 ```
 
-Desse modo, temos que o nome do conjunto é representado pela letra `A` maiúscula, o conjunto é representado pelas chaves `{` e `}` e os elementos é indicado pelas letras `a`, `e`, `i`, `o` e `u` em minúsculo e separados por vírgulas.
+Desse modo, temos que o nome do conjunto é representado pela letra `A` maiúscula, o conjunto é representado pelas chaves `{` e `}` e os elementos é indicado pelas letras `a`, `e`, `i`, `o` e `u` em minúsculo e separados por vírgulas. Observa-se que, como dito anteriormente, se um conjunto é formado por letras, estas devem ser representadas em minúsculo.
 
+Outra forma de se representar um conjunto, como dito anteriormente, é pelo **Diagrama de Venn**, que é a representação por meio do desenho de uma linha poligonal fechada, dentro da qual se escrevem os elementos do conjunto em qualquer ordem. Por exemplo, se desejamos representar o conjunto A, das vogais do nosso alfabeto por meio de um **Diagrama de Venn**
+
+```mermaid
+flowchart TB
+    subgraph U [Universo (U)]
+        A((A = {a, e, i, o, u}))
+    end
+```
 
