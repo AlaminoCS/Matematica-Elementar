@@ -121,3 +121,8 @@ B = {x ∈ A | x é par}
 
 Vamos aprender a ler esta fórmula. O conjunto `B` é constituído pelos elementos `x` que pertencem `∈` ao conjunto `A` **tal que** `|` (a barrinha vertical `|` é lida na matemática como **tal que**) `x é par`.
 
+Vamos imaginar um novo conjunto `C` com os elementos `1`, `3` e `5` e portanto `C = {1, 3, 5}`. Veja, ao contrário de `B`, cujos elementos são **pares** o conjunto `C` é constituído de algarismos ímpares e portanto 
+
+```
+C = {x ∈ A | x é ímpar }
+```
