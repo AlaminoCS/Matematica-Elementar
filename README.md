@@ -151,7 +151,8 @@ B = {a, e, i, o, u}
 A ∪ B = {a, b, c, d, e, i, o, u}
 ```
 
-Perceba que os elementos que se repetem serão representados uma única vez.
+Perceba que os elementos que se repetem serão representados uma única vez. 
+Pode-se dizer ainda que, a **União de Conjuntos**, em termos aritméticos, é representado pela soma `+`.
 
 ![União de Conjuntos](https://res.cloudinary.com/uvew14n3/image/upload/v1797544618/a1d630cdff8be919231bc1c2410d1d72.png)
 
@@ -171,4 +172,15 @@ B = {a, e, i, o, u}
 A ∩ B = {a, e}
 ```
 
+Pode-se dizer ainda que, a **Interseção de Conjuntos**, em termos aritméticos, é representado pela multiplicação `.`, `x` ou em termos computacionais `*`.
+
 ![Interseção de Conjuntos](https://res.cloudinary.com/uvew14n3/image/upload/v1797545203/a89603e065d7fdf0feb48e810c35bb45.png)
+
+#### Diferença de Conjuntos
+É um novo conjunto formado pelos elementos do primeiro conjunto que não pertencem ao segundo conjunto.
+Podemos ler a notação abaixo da seguinte maneira. Dado que a diferença `-` entre os conjuntos `A` e `B` tal que `|` o elemento `x` pertence `∈` ao conjunto `A` e elemento `x` não pertence `∉` ao conjunto `B`.
+```
+A - B = {x | x ∈ A e x ∉ B}
+```
+
+Vamos a um exemplo
