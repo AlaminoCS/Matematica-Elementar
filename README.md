@@ -170,3 +170,5 @@ A = {a, b, c, d, e}
 B = {a, e, i, o, u}
 A ∩ B = {a, e}
 ```
+
+![Interseção de Conjuntos](https://res.cloudinary.com/uvew14n3/image/upload/v1797544883/d41ce8330599f1dbb0cd2660314bf545.png)
