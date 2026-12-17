@@ -132,7 +132,7 @@ C = {x ∈ A | x é ímpar }
 Agora falaremos sobre operações com conjuntos, estaremos portanto fazendo uma aplicação. 
 
 #### União de Conjuntos
-Vamos começar com a **União** ou **Reunião de conjuntos**. A **reunião de conjuntos** é representado pelo símbolo `∪`. Nesse caso, a **União** de dois ou mais conjuntos será um conjunto cujos elementos pertencem aos conjuntos dados. Então se tenho uma conjunto `A` e unir com um conjunto `B` nós vamos representar por `A ∪ B`.  A união desses conjuntos é um conjunto e por isso será representado dentro de chaves `{` `}`.
+Vamos começar com a **União** ou **Reunião de conjuntos**. A **reunião de conjuntos** é representado pelo símbolo `∪`. Nesse caso, a **União** de dois ou mais conjuntos será um conjunto cujos elementos pertencem aos conjuntos dados. Então se tenho um conjunto `A` e quero unir seus elementos com um conjunto `B` nós vamos representar por `A ∪ B`.  A união desses conjuntos é um conjunto e por isso será representado dentro de chaves `{` `}`.
 
 ```
 A ∪ B = {x | x ∈ A ou x ∈ B}
@@ -143,7 +143,7 @@ Segundo o professor Castanheira, é muito importante que a partir de agora o sí
 
 Dados o conjunto `A` **ou** `∪` `B` tem elementos `x` tal que `|` os elementos `x` pertencem `∈` ao conjunto `A` **ou** os elementos `x` pertencem `∈` ao conjunto `B`.
 
-Vamos a um exemplo. Dado que temos o conjunto `A` com os elementos `a`, `b`, `c`, `d` e `e` e o conjunto `B` tem os elementos `a`, `e`, `i`, `o` e `u` temos que `A` **ou** (`∪`) `B` tem os elementos `a`, `b`, `c`, `d`, `e`, `i`, `o` e `u` e portanto tem a seguinte notação.
+Vamos a um exemplo. Dado que temos o conjunto `A` com os elementos `a`, `b`, `c`, `d` e `e` e o conjunto `B` tem os elementos `a`, `e`, `i`, `o` e `∪` temos que `A` **ou** (`∪`) `B` tem os elementos `a`, `b`, `c`, `d`, `e`, `i`, `o` e `u` e portanto tem a seguinte notação.
 
 ```
 A = {a, b, c, d, e}
@@ -151,4 +151,23 @@ B = {a, e, i, o, u}
 A ∪ B = {a, b, c, d, e, i, o, u}
 ```
 
-Percebam que os elementos que se repetem serão representados uma única vez.
+Perceba que os elementos que se repetem serão representados uma única vez.
+
+
+
+
+#### Interseção de Conjuntos
+Vamos falar agora sobre a **Interseção de conjuntos**. A **interseção de conjuntos** é representado pelo símbolo `∩`. Nesse caso, a **Interseção** de dois ou mais conjuntos será um conjunto cujos elementos são comuns aos conjuntos dados. Então se quero fazer a interseção dos elementos pertencentes ao conjunto `A` com os elementos do conjunto `B` para descobrir quais são os elementos que os conjuntos tem em comum, nós vamos representar por `A ∩ B`.  A união desses conjuntos será representada de forma semelhante ao exemplo da união de conjuntos visto anteriormente.
+
+```
+A ∩ B = {x | x ∈ A e x ∈ B}
+```
+A leitura de tal notação, portanto ficaria assim: A interseção `∩` de conjunto `A` e conjunto `B` tem elementos `x` tal que `|` os elementos `x` pertencem `∈` ao conjunto `A` e os elementos `x` pertencem `∈` ao conjunto `B`. 
+
+Vamos a um exemplo. Dado que temos o conjunto `A` com os elementos `a`, `b`, `c`, `d` e `e` e o conjunto `B` tem os elementos `a`, `e`, `i`, `o` e `∩` temos que `A` **e** (`∩`) `B` tem os elementos `a`, e `e` e portanto tem a seguinte notação.
+
+```
+A = {a, b, c, d, e}
+B = {a, e, i, o, u}
+A ∩ B = {a, e}
+```
