@@ -153,8 +153,7 @@ A ∪ B = {a, b, c, d, e, i, o, u}
 
 Perceba que os elementos que se repetem serão representados uma única vez.
 
-
-
+![União de Conjuntos](https://res.cloudinary.com/uvew14n3/image/upload/v1797544618/a1d630cdff8be919231bc1c2410d1d72.png)
 
 #### Interseção de Conjuntos
 Vamos falar agora sobre a **Interseção de conjuntos**. A **interseção de conjuntos** é representado pelo símbolo `∩`. Nesse caso, a **Interseção** de dois ou mais conjuntos será um conjunto cujos elementos são comuns aos conjuntos dados. Então se quero fazer a interseção dos elementos pertencentes ao conjunto `A` com os elementos do conjunto `B` para descobrir quais são os elementos que os conjuntos tem em comum, nós vamos representar por `A ∩ B`.  A união desses conjuntos será representada de forma semelhante ao exemplo da união de conjuntos visto anteriormente.
