@@ -127,3 +127,13 @@ Vamos imaginar um novo conjunto `C` com os elementos `1`, `3` e `5` e portanto `
 C = {x ∈ A | x é ímpar }
 ```
 ![Subconjunto definido por uma propriedade](https://res.cloudinary.com/uvew14n3/image/upload/v1797447945/dd8ec79203686226608a73d16554ca26.png)
+
+### Na Prática
+Agora falaremos sobre operações com conjuntos, estaremos portanto fazendo uma aplicação. 
+
+#### União de Conjuntos
+Vamos começar com a **União** ou **Reunião de conjuntos**. A **reunião de conjuntos** é representado pelo símbolo `∪`. Nesse caso, a **União** de dois ou mais conjuntos será um conjunto cujos elementos pertencem aos conjuntos dados. Então se tenho uma conjunto `A` e unir com um conjunto `B` nós vamos representar por `A ∪ B`.  A união desses conjuntos é um conjunto e por isso será representado dentro de chaves `{` `}`.
+
+```
+A ∪ B = {x | x ∈ A ou x ∈ B}
+```
