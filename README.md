@@ -137,3 +137,18 @@ Vamos começar com a **União** ou **Reunião de conjuntos**. A **reunião de co
 ```
 A ∪ B = {x | x ∈ A ou x ∈ B}
 ```
+A leitura de tal notação, portanto ficaria assim: A união `∪` de conjunto `A` e conjunto `B` tem elementos `x` tal que `|` os elementos `x` pertencem `∈` ao conjunto `A` ou os elementos `x` pertencem `∈` ao conjunto `B`. 
+
+Segundo o professor Castanheira, é muito importante que a partir de agora o símbolo de união `∪` seja lido como **ou**. Portanto, a leitura da notação `A ∪ B` deixaria de ser `A` **União** `B` e passaria a ser `A` **ou** `B`. A leitura completa da notação, fica assim.
+
+Dados o conjunto `A` **ou** `∪` `B` tem elementos `x` tal que `|` os elementos `x` pertencem `∈` ao conjunto `A` **ou** os elementos `x` pertencem `∈` ao conjunto `B`.
+
+Vamos a um exemplo. Dado que temos o conjunto `A` com os elementos `a`, `b`, `c`, `d` e `e` e o conjunto `B` tem os elementos `a`, `e`, `i`, `o` e `u` temos que `A` **ou** (`∪`) `B` tem os elementos `a`, `b`, `c`, `d`, `e`, `i`, `o` e `u` e portanto tem a seguinte notação.
+
+```
+A = {a, b, c, d, e}
+B = {a, e, i, o, u}
+A ∪ B = {a, b, c, d, e, i, o, u}
+```
+
+Percebam que os elementos que se repetem serão representados uma única vez.
