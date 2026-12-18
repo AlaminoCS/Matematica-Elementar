@@ -1,5 +1,7 @@
 # Matemática Elementar
 
+
+
 A disciplina será ministrada pelo professor [**Nelson Pereira Castanheira**](https://www.uninter.com/noticias/o-homem-dos-numeros-infinitos-conquista-a-imortalidade-das-letras) que apresentou o seguinte currículo:
 
 O professor fez eletrônica na Universidade Federal do Paraná, depois Matemática, Física e Desenho na Pontifícia Universidade Católica. Depois fez alguns cursos de pós graduação sendo eles 
