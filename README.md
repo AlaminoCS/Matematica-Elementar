@@ -223,4 +223,7 @@ O Complementar `C` do conjunto `B` em relação ao conjunto `A` será dada por:
 C^{B}_{A} = A - B = {1, 4}
 ```
 
-Nota-se que o que temos aqui é a verificação do que existe no conjunto `A` que não existe no conjunto `B` de modo que `B` fique igual ao `A`.
+Nota-se que o que temos aqui é a verificação do que existe no conjunto `A` que não existe no conjunto `B`. Você pode fazer a seguinte pergunta pra facilitar: 
+
+> O que falta em `B` para se chegar em `A` e o que tem em `A` que falta para o `B`?
+
