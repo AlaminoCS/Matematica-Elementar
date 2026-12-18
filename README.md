@@ -243,3 +243,24 @@ Todo ponto do plano possui duas **coordenadas**. Do ponto, traçamos uma reta pe
 
 **Exemplo.** Um ponto localizado à esquerda da origem e acima do eixo horizontal tem a primeira coordenada negativa e a segunda positiva, como em `(-a, b)`. Esse é o ponto marcado no segundo quadrante da figura.
 
+![Plano de produto cartesiano](https://res.cloudinary.com/uvew14n3/image/upload/v1797624453/426d1908bf3658a99d7ec2aab4715295.png)
+
+Enfim, com base nessa releitura, o que seria um produto cartesiano? Dados os conjuntos `A` e `B`, o objeto `(a, b)`, e que `a` pertence `∈` a `A` e `b` pertence `∈` a `B`, recebe o nome de **par ordenado** que num plano corresponde as coordenadas de um ponto. E o conjunto de todos os pares ordenados `(a, b)`, com `a ∈ A` e `b ∈ B`, recebe o nome de produto cartesiano de `A` e `B` indicado por:
+
+```
+A x B = {(a, b)}
+```
+
+Não seria diferente tratarmos `A x B` como "`A` vezes `B`" já que estamos falando de um **produto**. Este `A x B` é um conjunto - e portanto é representado entre chaves `{` e `}` - de elementos de pares ordenados `a` e `b` - `(a, b)` tal que `|` que `a` pertence `∈` ao conjunto `A` e `b` pertence `∈` ao conjunto `B`.
+
+Vamos a um exemplo. 
+
+Qual é o **produto cartesiano** entre os conjuntos `A = {2, 5}` e `B = {1, 4}`?
+
+```
+A x B = {(2, 1), (2, 4), (5, 1), (5, 4) }
+```
+
+Veja que ainda é possível saber quantos pares de produtos cartesianos teremos no plano multiplicando a quantidade de elementos dos conjuntos. Logo se `A` tem 2 elementos e `B` tem outros 2 elementos, sabemos que o resultado de produtos cartesianos desse plano será 4, pois `A x B = x`, logo `2 x 2 = 4`.
+
+![Exercício](https://res.cloudinary.com/uvew14n3/image/upload/v1797625667/7bae585014a4f4ce47062eb3cd3d5dac.png)
