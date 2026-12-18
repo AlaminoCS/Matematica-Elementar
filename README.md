@@ -200,3 +200,11 @@ A - B ≠ B - A
 ```
 
 Podemos ainda pensar na leitura como: você pega o conjunto `A` e então **tira** (subtrai) dele os elementos que também estão em `B`. Por isso o traço de menos `-` faz todo sentido conceitual.
+
+#### Complementação entre conjuntos
+A complementação é um caso especial da diferença entre conjuntos. A complementação de conjuntos é a verificação do que falta em um determinado conjunto em relação a outro. Assim, se o conjunto `A` está contido em `B` (`A ⊂ B`), a diferença do que existe no conjunto `B` para o conjunto `A` (`B - A`) recebe o nome de **complementar** de `A` em relação a `B`.
+
+
+
+
+
