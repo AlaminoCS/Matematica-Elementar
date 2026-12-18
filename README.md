@@ -227,3 +227,19 @@ Nota-se que o que temos aqui é a verificação do que existe no conjunto `A` qu
 
 > O que falta em `B` para se chegar em `A` e o que tem em `A` que falta para o `B`?
 
+#### Produto cartesiano
+
+Antes de definir o produto cartesiano, vamos relembrar como representamos um ponto no plano.
+
+O plano é formado por dois eixos que se cruzam perpendicularmente (eixos ortogonais): um horizontal e um vertical. O ponto onde eles se encontram é a **origem**, que marca o valor zero. 
+
+- Para a direita e para cima, os valores são positivos;
+- para a esquerda e para baixo, negativos.
+
+Todo ponto do plano possui duas **coordenadas**. Do ponto, traçamos uma reta perpendicular até o eixo horizontal — lemos ali o primeiro valor — e outra até o eixo vertical — lemos ali o segundo valor. Escrevemos essas duas coordenadas entre parênteses, separadas por vírgula: `(a, b)`. A ordem importa:
+`(a, b)` é diferente de `(b, a)`.
+
+> No nosso material, usaremos letras **minúsculas** para as coordenadas, reservando as **maiúsculas** para os conjuntos.
+
+**Exemplo.** Um ponto localizado à esquerda da origem e acima do eixo horizontal tem a primeira coordenada negativa e a segunda positiva, como em `(-a, b)`. Esse é o ponto marcado no segundo quadrante da figura.
+
