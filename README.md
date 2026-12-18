@@ -261,6 +261,6 @@ Qual é o **produto cartesiano** entre os conjuntos `A = {2, 5}` e `B = {1, 4}`?
 A x B = {(2, 1), (2, 4), (5, 1), (5, 4) }
 ```
 
-Veja que ainda é possível saber quantos pares de produtos cartesianos teremos no plano multiplicando a quantidade de elementos dos conjuntos. Logo se `A` tem 2 elementos e `B` tem outros 2 elementos, sabemos que o resultado de produtos cartesianos desse plano será 4, pois `A x B = x`, logo `2 x 2 = 4`.
+Veja que ainda é possível saber quantos pares ordenados teremos no plano multiplicando a quantidade de elementos dos conjuntos. Logo se `A` tem 2 elementos e `B` tem outros 2 elementos, sabemos que o resultado de produtos cartesianos desse plano será 4, pois `A x B = x`, logo `2 x 2 = 4`.
 
 ![Exercício](https://res.cloudinary.com/uvew14n3/image/upload/v1797625667/7bae585014a4f4ce47062eb3cd3d5dac.png)
