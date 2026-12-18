@@ -151,13 +151,16 @@ B = {a, e, i, o, u}
 A ∪ B = {a, b, c, d, e, i, o, u}
 ```
 
-Perceba que os elementos que se repetem serão representados uma única vez. 
+Perceba que os elementos que se repetem serão representados uma única vez. Quando falamos **união** nós estamos fazendo uma **soma**. Nós estamos unindo os elementos de um conjunto ao outro, estamos somando ambos.
+
 Pode-se dizer ainda que, a **União de Conjuntos**, em termos aritméticos, é representado pela soma `+`.
 
 ![União de Conjuntos](https://res.cloudinary.com/uvew14n3/image/upload/v1797544618/a1d630cdff8be919231bc1c2410d1d72.png)
 
 #### Interseção de Conjuntos
 Vamos falar agora sobre a **Interseção de conjuntos**. A **interseção de conjuntos** é representado pelo símbolo `∩`. Nesse caso, a **Interseção** de dois ou mais conjuntos será um conjunto cujos elementos são comuns aos conjuntos dados. Então se quero fazer a interseção dos elementos pertencentes ao conjunto `A` com os elementos do conjunto `B` para descobrir quais são os elementos que os conjuntos tem em comum, nós vamos representar por `A ∩ B`.  A união desses conjuntos será representada de forma semelhante ao exemplo da união de conjuntos visto anteriormente.
+
+
 
 ```
 A ∩ B = {x | x ∈ A e x ∈ B}
@@ -183,4 +186,17 @@ Podemos ler a notação abaixo da seguinte maneira. Dado que a diferença `-` en
 A - B = {x | x ∈ A e x ∉ B}
 ```
 
+> "Alguns autores também representam a diferença com o símbolo `\`, escrevendo `A \ B`. Ambas as notações são corretas."
+
 Vamos a um exemplo
+Dados o conjunto `A` com os elementos `0`, `1` e `2` e o conjunto `B` com os elementos `2`, `3` e `4`, a diferença entre o conjunto `A` e o conjunto `B` será dada por `A - B = {0, 1}` ou seja, os elementos que pertencem ao conjunto `A` e que não pertencem ao conjunto `B` são os algarismos `0` e `1`. Sendo assim, `B - A` é diferente de `A - B`, visto que os elementos que pertencem ao conjunto `B` e que não pertencem ao conjunto `A` são os algarismos `3` e `4`. Logo:
+
+```
+A = {0, 1, 2}
+B = {2, 3, 4}
+A - B = {0, 1}
+B - A = {3, 4}
+A - B ≠ B - A
+```
+
+Podemos ainda pensar na leitura como: você pega o conjunto `A` e então **tira** (subtrai) dele os elementos que também estão em `B`. Por isso o traço de menos `-` faz todo sentido conceitual.
