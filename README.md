@@ -1,7 +1,5 @@
 # Matemática Elementar
 
-
-
 A disciplina será ministrada pelo professor [**Nelson Pereira Castanheira**](https://www.uninter.com/noticias/o-homem-dos-numeros-infinitos-conquista-a-imortalidade-das-letras) que apresentou o seguinte currículo:
 
 O professor fez eletrônica na Universidade Federal do Paraná, depois Matemática, Física e Desenho na Pontifícia Universidade Católica. Depois fez alguns cursos de pós graduação sendo eles 
@@ -206,7 +204,23 @@ Podemos ainda pensar na leitura como: você pega o conjunto `A` e então **tira*
 #### Complementação entre conjuntos
 A complementação é um caso especial da diferença entre conjuntos. A complementação de conjuntos é a verificação do que falta em um determinado conjunto em relação a outro. Assim, se o conjunto `A` está contido em `B` (`A ⊂ B`), a diferença do que existe no conjunto `B` para o conjunto `A` (`B - A`) recebe o nome de **complementar** de `A` em relação a `B`.
 
-
 ```math
-C^{A}_{B}
+C^{A}_{B} = B - A = {x | x ∈ B e x ∉ A}
 ```
+
+Dessa forma, lemos a fórmula da seguinte maneira. A **Complementação** `C` de `A` em relação a `B` que é a diferença do conjunto `B` em relação ao conjunto `A` e portanto `B - A` é um conjunto que tem elementos `x` tal que `|` os elementos x pertencem `∈` ao conjunto `B` e os elementos `x` não pertencem `∉` ao conjunto `A`. 
+
+Exemplo, dados os conjuntos
+
+```
+A = {1, 2, 3, 4, 5}
+B = {2, 3, 5}
+```
+
+O Complementar `C` do conjunto `B` em relação ao conjunto `A` será dada por:
+
+```
+C^{B}_{A} = A - B = {1, 4}
+```
+
+Nota-se que o que temos aqui é a verificação do que existe no conjunto `A` que não existe no conjunto `B` de modo que `B` fique igual ao `A`.
