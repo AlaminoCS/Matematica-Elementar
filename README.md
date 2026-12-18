@@ -207,8 +207,8 @@ Podemos ainda pensar na leitura como: você pega o conjunto `A` e então **tira*
 A complementação é um caso especial da diferença entre conjuntos. A complementação de conjuntos é a verificação do que falta em um determinado conjunto em relação a outro. Assim, se o conjunto `A` está contido em `B` (`A ⊂ B`), a diferença do que existe no conjunto `B` para o conjunto `A` (`B - A`) recebe o nome de **complementar** de `A` em relação a `B`.
 
 
-```
-$$
+```math
+
 {}C^{A}_{B}
-$$
+
 ```
