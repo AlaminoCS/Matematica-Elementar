@@ -209,6 +209,6 @@ A complementação é um caso especial da diferença entre conjuntos. A compleme
 
 ```math
 
-{}C^{A}_{B}
+C^{A}_{B}
 
 ```
