@@ -208,4 +208,5 @@ A complementação é um caso especial da diferença entre conjuntos. A compleme
 
 
 ```math
-\(\begin{aligned} & 2^{10} = 1024 \\ & x^2 + y^2 = z^2 \end{aligned} \%\%\)MAGIT_PARSER_PROTECT%%```
+\(\begin{aligned} & C^{A}_{B}
+```
