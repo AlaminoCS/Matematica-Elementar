@@ -205,7 +205,7 @@ Podemos ainda pensar na leitura como: você pega o conjunto `A` e então **tira*
 A complementação é um caso especial da diferença entre conjuntos. A complementação de conjuntos é a verificação do que falta em um determinado conjunto em relação a outro. Assim, se o conjunto `A` está contido em `B` (`A ⊂ B`), a diferença do que existe no conjunto `B` para o conjunto `A` (`B - A`) recebe o nome de **complementar** de `A` em relação a `B`.
 
 ```math
-C^{A}_{B} = B - A = {x | x ∈ B e x ∉ A}
+C^{A}_{B} = B - A = {x | x ∈ B  e x ∉ A}
 ```
 
 Dessa forma, lemos a fórmula da seguinte maneira. A **Complementação** `C` de `A` em relação a `B` que é a diferença do conjunto `B` em relação ao conjunto `A` e portanto `B - A` é um conjunto que tem elementos `x` tal que `|` os elementos x pertencem `∈` ao conjunto `B` e os elementos `x` não pertencem `∉` ao conjunto `A`. 
@@ -219,7 +219,7 @@ B = {2, 3, 5}
 
 O Complementar `C` do conjunto `B` em relação ao conjunto `A` será dada por:
 
-```
+```math
 C^{B}_{A} = A - B = {1, 4}
 ```
 
