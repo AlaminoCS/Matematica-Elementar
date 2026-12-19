@@ -266,3 +266,7 @@ Veja que ainda é possível saber quantos pares ordenados teremos no plano multi
 ![Exercício](https://res.cloudinary.com/uvew14n3/image/upload/v1797625667/7bae585014a4f4ce47062eb3cd3d5dac.png)
 
 Assim, tem-se o produto cartesiano de dois conjunto, cujo resultado é um conjunto, cujos elementos são pares ordenados que podemos utilizar para representação de pontos no plano e isso será muito útil ao longo do curso.
+
+## AULA 2 - Sistemas numéricos
+
+Nesta aula notaremos que a necessidade de medir as coisas por números fez com que se desenvolvessem os sistema numéricos. Você conhecerá, também, algumas operações que podem ser feitas utilizando os números relativos e racionais, potências e raízes.
