@@ -270,3 +270,13 @@ Assim, tem-se o produto cartesiano de dois conjunto, cujo resultado é um conjun
 ## AULA 2 - Sistemas numéricos
 
 Nesta aula notaremos que a necessidade de medir as coisas por números fez com que se desenvolvessem os sistema numéricos. Você conhecerá, também, algumas operações que podem ser feitas utilizando os números relativos e racionais, potências e raízes.
+
+Olá! Seja bem-vindo à nossa segunda aula de “Matemática Básica”.
+
+Já parou para pensar no quanto utilizamos a noção de quantidade? Você vai ao mercado e pede “um quilo disso”, “tantas unidades daquilo”.
+
+Imagine como seria nossa vida se não tivéssemos os números para medir as coisas. Como explicaríamos a outros a nossa idade? Como calcularíamos o valor das coisas? Em uma empresa, como seriam organizados os processos de gerência? Como controlaríamos o número de funcionários e seus salários? A vida seria bem complicada, não é mesmo?
+
+### Tema 1 - Sistemas numéricos
+
+Durante a história da humanidade, algumas formas de representar quantidades foram desenvolvidas para facilitar a vida do homem. Esses sistemas de números eram utilizados também para fazer cálculos. Segundo Harold Davenport (2008) no livro ["The Higher Arithmetic: an introduction to the Theory of Numbers"](https://www.amazon.com.br/dp/0521634466?lv=shuf&channelId=425&plpRedirect=mhFallback), a aritmética, ou a teoria dos números, deixou os homens curiosos desde as civilizações antigas. Essas populações ancestrais deixaram vestígios escritos de como resolviam seus problemas relacionados à operacionalização de quantidades.
