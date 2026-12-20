@@ -309,3 +309,7 @@ Podemos observar melhor os números inteiros através do estudo da **reta numér
 Todo número inteiro tem um **antecessor** `n - 1` imediatamente à esquerda e um **sucessor** `n + 1` imediatamente à direita. Além disso, todo número inteiro, com exceção do zero `0` tem seu número **oposto** ou **simétrico**. Dá-se como números simétricos dois números que tem a mesma distância do zero mas em lados contrários como `-4` e `+4`.
 
 ![Reta Numérica](https://res.cloudinary.com/uvew14n3/image/upload/v1797781224/2389bb2853584c10495ab8f243bfe281.png)
+
+#### Números Racionais `ℚ`
+
+
