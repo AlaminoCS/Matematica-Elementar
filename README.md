@@ -280,3 +280,32 @@ Imagine como seria nossa vida se não tivéssemos os números para medir as cois
 ### Tema 1 - Sistemas numéricos
 
 Durante a história da humanidade, algumas formas de representar quantidades foram desenvolvidas para facilitar a vida do homem. Esses sistemas de números eram utilizados também para fazer cálculos. Segundo Harold Davenport (2008) no livro ["The Higher Arithmetic: an introduction to the Theory of Numbers"](https://www.amazon.com.br/dp/0521634466?lv=shuf&channelId=425&plpRedirect=mhFallback), a aritmética, ou a teoria dos números, deixou os homens curiosos desde as civilizações antigas. Essas populações ancestrais deixaram vestígios escritos de como resolviam seus problemas relacionados à operacionalização de quantidades.
+
+#### Números Naturais `ℕ`
+
+Os **números naturais** são representados pela letra `N` e são classificados como são aqueles inteiros que começam do `0` e vão até o infinito. O conjunto de **números naturais** não contem nenhum símbolo à sua esquerda seja ele positivo `+` ou negativo `n`.
+
+```
+ℕ = {0, 1, 2, 3, 4, 5, ...}
+```
+
+A expressão **números naturais** vem do fato de esses números surgirem espontaneamente da experiência humana e da natureza, enquanto o símbolo `ℕ` é a inicial latina da palavra *naturalis* (natural) estilizada com traço duplo para diferenciar o conjunto matemático de uma variável comum. Como o latim era a língua universal da ciência na Europa, a inicial `N` foi adotada de forma padronizada em diversos idiomas (como *natural* em português, inglês e espanhol, ou *natürliche* em alemão).
+
+O estilo **negrito de quadro** `ℕ`, também conhecido como *blackboard bold* surgiu com matemáticos na década de 1930, principalmente o grupo francês [**Nicola Bourbaki**](https://pt.wikipedia.org/wiki/Nicolas_Bourbaki) que precisavam destacar conjuntos numéricos importantes em textos impressos usando **negrito**. Como era difícil e demorado pintar uma letra grossa com giz no quadro negro durante as aulas, os professores passaram a desenhar um traço duplo para simular o negrito.
+
+#### Números Inteiros `ℤ`
+Os **números inteiros** são representados pela letra `ℤ` e forma o conjunto numérico composto pelos **números naturais** vistos anteriormente e seus respectivos negativos `-`. Já o símbolo `ℤ` vem da palavra alemã *Zahlen* que significa "números".
+
+```
+ℤ = {..., -3, -2, -1, 0, 1, 2, 3, ...}
+```
+
+Veja que, se os números inteiros `ℤ` são compostos de números naturais então 
+
+> os **números naturais** estão **contidos** em **números inteiros**, logo `ℕ ⊂ ℤ`.
+
+Podemos observar melhor os números inteiros através do estudo da **reta numérica**. Na reta numérica, o zero `0` funciona como ponto de origem, ou **elemento neutro**. Os números positivos ficam à direita do zero e crescem para o infinito, enquanto os números negativos ficam à esquerda do zero e decrescem para o infinito.
+
+Todo número inteiro tem um **antecessor** `n - 1` imediatamente à esquerda e um **sucessor** `n + 1` imediatamente à direita. Além disso, todo número inteiro, com exceção do zero `0` tem seu número **oposto** ou **simétrico**. Dá-se como números simétricos dois números que tem a mesma distância do zero mas em lados contrários como `-4` e `+4`.
+
+
