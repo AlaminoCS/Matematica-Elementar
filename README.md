@@ -373,4 +373,29 @@ Eles existem para resolver a separação do degrau anterior: em vez de lidar com
 Os números reais resolvem todas as medidas de comprimento, área, tempo e temperatura, mas ainda travam em uma operação algébrica: raízes de índice par de números negativos, como `√-4` pois nenhum número real multiplicado por ele mesmo dá `-4`. Esse limite é o que dá origem aos **Números Complexos `ℂ`**.
 
 #### Números Complexos `ℂ`
+Os **números complexos** `ℂ` são o conjunto numérico que reúne os **números reais** `ℝ` e os números imaginários, permitindo calcular raízes de índice par de números negativos `√-4`. Eles representam o degrau seguinte na evolução dos conjuntos numéricos: onde a reta real `ℝ` não basta, os complexos expandem a matemática para um plano bidimensional. Onde os **Números Reais** `ℝ` travam?
+
+Nos números reais, a multiplicação segue a regra de sinais:
+
+- Positivo `x` Positivo `=` Positivo `2 x 2 = 4`
+- Negativo `x` Negativo `=` Positivo `-2 x -2 = 4`
+
+Por isso, dentro de `ℝ`, **nenhum número elevado ao quadrado dá resultado negativo**. Equações simples como `x^2 + 1 = 0` (ou seja, `x = √-1` simplesmente não têm solução real. A solução pra isso é a **unidade imaginária *`i`*** que veremos mais adiante.
+
+Todo número complexo `z` é escrito combinando uma parte real e uma parte imaginária:
+
+```
+z = a + bi 
+```
+
+- `a` é um número real (chamado de parte real de `z`).
+- `b` é um número real (chamado de parte imaginária de `z`).
+- `i` é a unidade imaginária.
+
+Enquanto os números reais cabem inteiros em uma única linha (a reta real), os números complexos precisam de duas dimensões para serem desenhados, formando o chamado **Plano de Argand-Gauss**:
+
+- Eixo horizontal: Representa a parte real `a`.
+- Eixo vertical: Representa a parte imaginária `b`.
+  
+Assim, um número complexo deixa de ser apenas um ponto numa linha e passa a ser um ponto (ou vetor) em um plano.
 
