@@ -324,10 +324,6 @@ Peguemos, por exemplo, o número `4`. Ele é considerado um número racional por
 
 Até mesmo a raiz quadrada de quatro (√4) é um número racional, pois o seu resultado é 2, que pode ser escrito como a fração 2/1. Veja que escrever apenas `√4/1` não prova que ele é racional, porque `√2` também pode ser escrito como `√2/1`, mas `√2` não é racional (já que √2 não é um número inteiro). Então **todas as vezes que podemos escrever um número como resultado de uma fração `a/b`, cujos denominadores `a` e `b` tem que ser números inteiros e também cujo denominador `b` tem que ser diferente de zero, este poderá ser considerado um número racional.**
 
-```
-ℚ = {..., 5/8, 0, -8, √4, 5 ...}
-```
-
 Na prática, os números racionais servem para representar divisões não exatas, ou seja, divisões cujos valores do dividendo e divisor tem como resultado um quociente seguido de um resto diferente de zero. Por exemplo, `4/2` é perfeitamente divisível, pois o resultado do quociente é dois e não resta nada na divisão. Já em `5/2` o quociente também é dois, mas como os valores de dividendo e divisor não são divisíveis sobra o resto `1`. Se continuarmos o cálculo usando o resto da divisão chegaremos ao número racional `2,5`. 
 
 E por que o denominador `b` tem que ser diferente de zero? 
@@ -336,4 +332,6 @@ E por que o denominador `b` tem que ser diferente de zero?
 
 Para provarmos isso, basta fazermos o inverso de uma divisão. Lembro que quando eu estava na terceira série meu pai me ensinou o conceito de *prova real** para saber se o cálculo da multiplicação ou da divisão estava correto. Por exemplo, sabemos que o resultado da divisão `10/2=5` porque `5*2=10`. Veja, na divisão o `10` é o dividendo, o `2` é o divisor, e o `5` é o quociente. Se pegarmos o quociente `5` e multiplicar pelo divisor `2` chegaremos ao resultado do dividendo `10`. Mas se fizermos `10/0` teríamos que encontrar um valor na multiplicação que fizesse com que `x*0=10` e na multiplicação todo valor multiplicado por zero é igual a zero, portanto nenhum valor de `x` tornaria a conta verdadeira.
 
+Lembremos ainda que, se os **números racionais** são um conjunto de frações `a/b` e cujos valores `a` e `b` são inteiros, então podemos dizer que os números inteiros `ℤ` estão contidos em `ℚ` de tal forma que `ℤ ⊂ ℚ`. Da mesma forma, os números naturais `ℕ` estão contidos em `ℤ` de tal forma que `ℕ ⊂ ℤ ⊂ ℚ`.
 
+#### Números Iracionais `𝕀`
