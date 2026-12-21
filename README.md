@@ -337,3 +337,23 @@ Lembremos ainda que, se os **números racionais** são um conjunto de frações 
 ![Reta numérica dos números racionais](https://res.cloudinary.com/uvew14n3/image/upload/v1797880054/6fe99cdf4235e06afa4cf37cf01ea192.png)
 
 #### Números Iracionais `𝕀`
+Até aqui, vimos que os **números racionais** resolvem praticamente qualquer problema de contagem, dívida e divisão de partes:
+- Naturais `ℕ`: contam quantidades `ℕ = {0, 1, 2, 3, 4, 5, ...}`.
+- Inteiros `ℤ`: incluem os negativos `ℤ = {..., -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, ...}`
+- Racionais `ℚ`: preenchem os espaços entre os inteiros com frações `a/b`, decimais exatos `0,75` e dízimas periódicas `0,3333...`.
+
+Durante muito tempo, acreditou-se que toda medida possível no universo poderia ser escrita como uma fração `a/b`  de dois inteiros.
+
+O problema estava quando o resultado de uma equação tinha como resultado um valor com casas decimais cuja sequência não cria uma padrão lógico repetível, como no caso de uma dízima periódica. Tomemos como exemplo o famoso número **pi** `π` cujo valor é `3,1415926535`. Na prática, suas casas decimais seguem infinitamente sem virar uma dízima periódica o que significa que ele não pode ser escrito como uma fração exata `a/b` com dois números inteiros (`b ≠ 0`).
+
+Os **números irracionais `𝕀`** surgem exatamente para dar nome a esses números que "escapam" das frações. Vale lembrar que a cadeia de inclusão vai até os racionais sendo que `ℕ ⊂ ℤ ⊂ ℚ`, mas `ℚ` não está contido em `𝕀` `ℚ ⊄ 𝕀`. 
+
+> Isso acontece porque os números irracionais são definidos pelo oposto dos racionais.
+
+Sem depender de conjuntos futuros, podemos identificar os irracionais olhando apenas para o comportamento deles:
+
+- Raízes não exatas: Sempre que uma raiz não resulta em um número inteiro ou em uma fração exata, como `√2`, `√3`, `√5`
+- Constantes geométricas e naturais como o número **pi** `π` `3,1415926535`
+- Decimais infinitos sem repetição criados por lógica como `0,101001000100001` que mesmo tendo uma lógica de aumentar os zeros, não há um bloco fixo se repetindo como numa dízima periódica, logo não vira fração.
+
+![números irracionais](https://res.cloudinary.com/uvew14n3/image/upload/v1797882303/1d2040aecf78dde589db4d6cc9a5f7b3.png)
