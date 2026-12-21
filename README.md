@@ -380,7 +380,11 @@ Nos números reais, a multiplicação segue a regra de sinais:
 - Positivo `x` Positivo `=` Positivo `2 x 2 = 4`
 - Negativo `x` Negativo `=` Positivo `-2 x -2 = 4`
 
-Por isso, dentro de `ℝ`, **nenhum número elevado ao quadrado dá resultado negativo**. Equações simples como `x^2 + 1 = 0` (ou seja, `x = √-1` simplesmente não têm solução real. A solução pra isso é a **unidade imaginária *`i`*** que veremos mais adiante.
+Por isso, dentro de `ℝ`, **nenhum número elevado ao quadrado dá resultado negativo**. Equações simples como `x^2 + 1 = 0` (ou seja, `x = √-1` simplesmente não têm solução real. A solução pra isso é a **unidade imaginária *`i`*** que veremos mais adiante. De tal modo que os números complexos podem ser representados como:
+
+```
+ℂ = {a + b * i} onde i = √-1
+```
 
 Todo número complexo `z` é escrito combinando uma parte real e uma parte imaginária:
 
@@ -398,4 +402,8 @@ Enquanto os números reais cabem inteiros em uma única linha (a reta real), os 
 - Eixo vertical: Representa a parte imaginária `b`.
   
 Assim, um número complexo deixa de ser apenas um ponto numa linha e passa a ser um ponto (ou vetor) em um plano.
+
+![Números complexos](https://res.cloudinary.com/uvew14n3/image/upload/v1797889847/adfc106af17b926d91b57b507f5a7531.png)
+
+### Tema 2 - Números Relativos
 
