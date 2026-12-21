@@ -359,3 +359,18 @@ Sem depender de conjuntos futuros, podemos identificar os irracionais olhando ap
 ![Representação ilustrativa dos números irracionais na reta numérica](https://res.cloudinary.com/uvew14n3/image/upload/v1797882303/1d2040aecf78dde589db4d6cc9a5f7b3.png)
 
 A representação acima ajuda a visualizar como os números irracionais se distribuem na reta numérica.
+
+#### Números Reais 
+
+O conjunto dos **números reais `ℝ`** é o conjunto de números formados pela união dos **números racionais `ℚ`** e **números irracionais `𝕀`**. 
+
+```
+ℝ = ℚ ∪ 𝕀 = {x | x ∈ ℚ ou x ∈ 𝕀}
+```
+
+Eles existem para resolver a separação do degrau anterior: em vez de lidar com duas caixas isoladas (a das frações e a das não frações), juntamos as duas em um único conjunto que preenche todos os pontos da reta numérica sem deixar nenhum buraco. Com os números reais, conseguimos encontrar todos os números na reta numérica, seja o `-3`, `1/2`, `√2` ou mesmo o `π`.
+
+Os números reais resolvem todas as medidas de comprimento, área, tempo e temperatura, mas ainda travam em uma operação algébrica: raízes de índice par de números negativos, como `√-4` pois nenhum número real multiplicado por ele mesmo dá `-4`. Esse limite é o que dá origem aos **Números Complexos `ℂ`**.
+
+#### Números Complexos `ℂ`
+
