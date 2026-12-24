@@ -416,5 +416,6 @@ A relação dos números relativos deveu-se à necessidade de se realizar opera�
 - Os números positivos podem ser representados sem o sinal de `+`
 - O maior número será sempre aquele que estiver mais à direita na reta matemática em relação ao zero.
 - Todo número positivo é maior que zero e todo número negativo é menor que zero.
-- 
+- O módulo ou valor absoluto de um número inteiro é a quantidade de unidades representadas por este número e independente do sinal. É representado entre duas barras verticais. Exemplo, o módulo de `|+5| = 5`, `|-3| = 3`, `|7| = 7`.
+- Dois números são simétricos quando possuem o mesmo módulo e sinais diferentes.
 
