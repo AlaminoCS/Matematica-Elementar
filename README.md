@@ -406,4 +406,15 @@ Assim, um número complexo deixa de ser apenas um ponto numa linha e passa a ser
 ![Números complexos](https://res.cloudinary.com/uvew14n3/image/upload/v1797889847/adfc106af17b926d91b57b507f5a7531.png)
 
 ### Tema 2 - Números Relativos
+Na matemática escola, o termo **Números Relativos** aparece com mais frequência como **números inteiros relativos** para designar o conjunto dos números inteiros, mas também pode ser estendido aos racionais e reais. Eles são chamados de **números relativos** porque seu valor e significado dependem diretamente da relação com um ponto de referência, geralmente o zero.
+
+A relação dos números relativos deveu-se à necessidade de se realizar operações que não tinham respostas no conjunto dos números naturais, ou seja, o conjunto `ℕ = {0, 1, 2, 3, 4, 5...}`. Por exemplo, se eu tenho **R$ 4,00** e gasto **R$ 7,0** é claro que isso só é possível se eu ficar devendo **R$ 3,00**. Mas como representar esse valor em matemática? Situações como esta motivo a criação de um novo conjunto de números tomando-se o zero como referência e convencionou-se que os números inteiros que ficassem à direita do zero seriam chamados de positivos e os que ficassem à esquerda do zero seria chamados de negativos. Como vimos, esse conjunto de números tem a representação `ℤ = {...-3, -2, -1, 0, 1, 2, 3...}`.
+
+[Algumas considerações importantes:](https://www.youtube.com/watch?v=K6YESUD9Ipc&t=6s)
+
+- O zero não tem valor positivo ou negativo.
+- Os números positivos podem ser representados sem o sinal de `+`
+- O maior número será sempre aquele que estiver mais à direita na reta matemática em relação ao zero.
+- Todo número positivo é maior que zero e todo número negativo é menor que zero.
+- 
 
