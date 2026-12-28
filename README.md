@@ -426,4 +426,35 @@ A relação dos números relativos deveu-se à necessidade de se realizar opera�
   `-(-3+6+7-8-2)=` fica `+3-6-7+8+2`
 Vamos agora estudar as operações matemáticas no conjunto de números inteiros.
 
+#### Adição
+Na adição, consideramos os seguintes casos. 
+
+**Se os números possuem o mesmo sinal somamos os módulos e mantemos o sinal comum.**
+
+Exemplo:
+
+```
++(+3)+(+5)+(+9)+(+6)+(+3)
+```
+
+Vamos lembrar das considerações importantes que citamoo sobre o uso do sinal positivo aparecer antes dos parênteses. 
+
+> Se antes dos parênteses aparecer um sinal positivo elimina-se o mesmo mantendo os sinais dos termos interiores.
+
+```
+(+3)(+5)(+9)(+6)(+3)
+```
+
+Uma vez removido o sinal positivo antes do parênteses e mantido os sinais interiores de cada um dos termos, podemos remover o parênteses.
+
+```
++3+5+9+6+3 = +26
+```
+
+Veja que o resultado da equação é `+26`, como números positivos podem ser representados sem o sinal de mais, como está descrito na consideração abaixo:
+
+> Os números positivos podem ser representados sem o sinal de `+`.
+
+Podemos representar a equação como `3+5+9+6+3 = 26`.
+
 
