@@ -433,7 +433,7 @@ Na adição, consideramos os seguintes casos.
 
 Exemplo:
 
-```
+```math
 +(+3)+(+5)+(+9)+(+6)+(+3)
 ```
 
@@ -441,13 +441,13 @@ Vamos lembrar das considerações importantes que citamoo sobre o uso do sinal p
 
 > Se antes dos parênteses aparecer um sinal positivo elimina-se o mesmo mantendo os sinais dos termos interiores.
 
-```
+```math
 (+3)(+5)(+9)(+6)(+3)
 ```
 
 Uma vez removido o sinal positivo antes do parênteses e mantido os sinais interiores de cada um dos termos, podemos remover o parênteses.
 
-```
+```math
 +3+5+9+6+3 = +26
 ```
 
@@ -461,38 +461,42 @@ Já se os números somados são negativos, devemos somar os módulos e manter o 
 
 Por exemplo:
 
-```
+```math
 (-2)+(-3)+(-6)(-8)+(-1)
 ```
 
 Nesse caso, simplesmente some os valores dos módulos e inclua o sinal de negativo no resultado. 
 
-```
+```math
 2+3+6+8+1 = -20
 ```
 
 
 E se os números tiverem sinais diferentes?
-```
+```math
 (-2)+(+5)+(-3)+(+8)+(-6)+(+7)
 ```
 
 Nesse caso, começamos somando os termos positivos.
-```
+```math
 (+5)+(+8)+(+7)
 5+8+7 = 20
 ```
 
 Depois somamos os negativos.
-```
+```math
 (-2)+(-3)+(-6)
 2+3+6 = -11
 ```
 
 O resultado final virá da subtração entre os dois valores encontrados e mantemos o sinal do maior módulo.
 
-```
+```math
 20-11 = 9
 ```
 
-De tal modo que `(-2)+(+5)+(-3)+(+8)+(-6)+(+7) = +9`
+De tal modo que
+
+```math
+(-2)+(+5)+(-3)+(+8)+(-6)+(+7) = +9
+```
