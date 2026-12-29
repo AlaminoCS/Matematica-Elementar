@@ -457,4 +457,16 @@ Veja que o resultado da equação é `+26`, como números positivos podem ser re
 
 Podemos representar a equação como `3+5+9+6+3 = 26`.
 
+Já se os números somados são negativos, devemos somar os módulos e manter o sinal.
 
+Por exemplo:
+
+```
+(-2)+(-3)+(-6)(-8)+(-1)
+```
+
+Nesse caso, simplesmente some os valores dos módulos e inclua o sinal de negativo no resultado. 
+
+```
+2+3+6+8+1 = -20
+```
