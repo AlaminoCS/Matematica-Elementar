@@ -494,3 +494,5 @@ O resultado final virá da subtração entre os dois valores encontrados e mante
 ```
 20-11 = 9
 ```
+
+De tal modo que `(-2)+(+5)+(-3)+(+8)+(-6)+(+7) = +9`
