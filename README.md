@@ -470,3 +470,27 @@ Nesse caso, simplesmente some os valores dos módulos e inclua o sinal de negati
 ```
 2+3+6+8+1 = -20
 ```
+
+
+E se os números tiverem sinais diferentes?
+```
+(-2)+(+5)+(-3)+(+8)+(-6)+(+7)
+```
+
+Nesse caso, começamos somando os termos positivos.
+```
+(+5)+(+8)+(+7)
+5+8+7 = 20
+```
+
+Depois somamos os negativos.
+```
+(-2)+(-3)+(-6)
+2+3+6 = -11
+```
+
+O resultado final virá da subtração entre os dois valores encontrados e mantemos o sinal do maior módulo.
+
+```
+20-11 = 9
+```
