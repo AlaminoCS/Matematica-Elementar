@@ -684,5 +684,5 @@ Hoje: 0
 
 Assim, voltar no tempo ($-4$) e inverter a situação de perda ($-5$) produz um valor positivo: o saldo anterior era R$ 20 maior do que o saldo atual.
 
-
+![Reta numérica da multiplicação](https://res.cloudinary.com/uvew14n3/image/upload/v1798664855/6e86aaf6dbc7335756b6129169391742.png)
 
