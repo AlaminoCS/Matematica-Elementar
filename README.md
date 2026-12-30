@@ -577,3 +577,24 @@ Agora é só juntar o resultado das equações dos grupos numéricos dos parênt
 ```
 +9+12+10=31 
 ```
+
+#### Multiplicação e Divisão
+A regra de sinais para multiplicação e divisão é a mesma. Se os sinais dos números inteiros relativos forem iguais o sinal será positivo. Se os sinais forem diferentes o resultado será negativo. Portanto, pra multiplicar ou dividir dois números relativos, basta multiplicar ou dividir os módulos e observar a regra de sinais.
+
+Vejamos alguns exemplos
+
+```math
+(+4).(+5)= +20
+```
+
+O primeiro é muito simples e já vimos isso nas aulas de tabuada do ensino primário. Agora vamos multiplicar dois números inteiros negativos, ou seja, posicionado à esquerda do zero.
+
+```math
+(-3).(-5)= +15
+```
+
+É a velha máxima aprendida no ensino primário:
+
+> Sinais iguais, **positivo**. Sinais diferentes, **negativo**.
+
+Mas como isso é possível? Como pode a multiplicação de dois números inteiros negativos resultarem em um valor positivo na reta aritmética?
