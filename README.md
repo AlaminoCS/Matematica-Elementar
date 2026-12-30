@@ -597,66 +597,92 @@ O primeiro é muito simples e já vimos isso nas aulas de tabuada do ensino prim
 
 > Sinais iguais, **positivo**. Sinais diferentes, **negativo**.
 
-Mas como isso é possível? Como pode a multiplicação de dois números inteiros negativos resultarem em um valor positivo na reta numérica? Vamos usar a analogia mais clara que existe: **dinheiro e dívida**.
+Por que multiplicar dois números negativos resulta em um número positivo? Podemos entender isso pensando em uma situação que varia ao longo do tempo.
 
-Vamos combinar:
-| Conceito / Sinal | Significado prático |
+Considere estas convenções:
+
+| Situação | Sinal |
 | :--- | :--- |
-| **Positivo ($+$)** | Ganhar / ter dinheiro |
-| **Negativo ($-$)** | Perder / dever dinheiro |
-| **Multiplicar ($\times$)** | Repetir uma situação várias vezes (ou "aplicar uma ação várias vezes") |
+| Ganhar R$ 5 por dia | $+5$ |
+| Perder R$ 5 por dia | $-5$ |
+| Olhar para um período que começa no futuro | $+4$ dias |
+| Olhar para um período que terminou há 4 dias | $-4$ dias |
 
-Agora vamos ver os exemplos usados anteriormente:
+O sinal do primeiro fator indica a direção do período em relação a hoje: positivo é futuro e negativo é passado. O sinal do segundo fator indica se o saldo aumenta ou diminui por dia.
 
-##### Caso 1: 
+Em todos os casos abaixo, vamos comparar o valor do período considerado com o valor de hoje, supondo que não haja outras alterações no saldo.
+
+##### Caso 1: ganhar no futuro
+
 ```math
 (+4) · (+5) = +20
 ```
 
-> Você ganha **R$ 5,00 por dia**, durante **4 dias**.
+Se você ganhar R$ 5 por dia durante os próximos 4 dias, terá R$ 20 a mais ao final desse período.
 
-- Ganhar = positivo 
-- 4 dias no futuro = positivo
-- Resultado: `+R$ 20,00` no bolso
+- $+4$: olhar 4 dias para o futuro;
+- $+5$: ganhar R$ 5 por dia;
+- $+20$: o saldo ficará R$ 20 maior.
 
-*Esse todo mundo entende.*
+##### Caso 2: perder no futuro
 
-##### Caso 2: 
-```math
-(-4) · (+5) = -20
-```
-> Você perde **R$ 5,00** por dia, durante **4 dias**.
-
-- Perder = negativo
-- 4 dias no futuro = positivo
-- Resultado: -R$ 20 (você está R$ 20 mais pobre)
-
-*Faz sentido: se você perde todo dia, no final está no negativo.*
-
-##### Caso 3: 
 ```math
 (+4) · (-5) = -20
 ```
-> Há 4 dias atrás, você ganhava R$ 5 por dia. Quanto você tinha a menos naquela época, comparado a hoje?
 
-- Ganhar = positivo (a ação é ganhar)
-- "Há 4 dias" = voltar no tempo = negativo
-- Resultado: -R$ 20 (você estava R$ 20 mais pobre no passado)
+Se você perder R$ 5 por dia durante os próximos 4 dias, terá R$ 20 a menos ao final desse período.
 
-*Esse é o mais traiçoeiro! Multiplicar por negativo é "inverter o tempo". Se hoje você tem mais dinheiro porque ganha todo dia, no passado você tinha menos.*
+- $+4$: olhar 4 dias para o futuro;
+- $-5$: perder R$ 5 por dia;
+- $-20$: o saldo ficará R$ 20 menor.
 
-##### Caso 4: 
+##### Caso 3: ganhar no passado
+
+```math
+(-4) · (+5) = -20
+```
+
+Imagine que hoje seu saldo seja R$ 0 e que você ganhou R$ 5 por dia durante os últimos 4 dias.
+
+Há 4 dias, antes de receber esses ganhos, seu saldo tinha que ser R$ 20 menor. Veja:
+
+```text
+Há 4 dias: -20
+1 dia depois: -15
+2 dias depois: -10
+3 dias depois: -5
+Hoje: 0
+```
+
+- $-4$: contamos 4 dias para trás;
+- $+5$: somamos R$ 5 por dia;
+- $-20$: o saldo há 4 dias era R$ 20 menor.
+
+Portanto, multiplicar por $-4$ significa contar 4 dias no sentido contrário: o valor de $-20$ é o saldo que havia antes dos quatro ganhos de R$ 5.
+
+##### Caso 4: perder no passado
+
 ```math
 (-4) · (-5) = +20
 ```
 
-> Há 4 dias atrás, você perdia R$ 5 por dia. Quanto você tinha a mais naquela época, comparado a hoje?
+Agora imagine que hoje seu saldo seja R$ 0 e que você perdeu R$ 5 por dia durante os últimos 4 dias.
 
-- Perder = negativo (a ação é perder)
-- "Há 4 dias" = voltar no tempo = negativo
-- Resultado: +R$ 20 (você estava R$ 20 mais rico no passado!) ✅
+Há 4 dias, antes de sofrer essas perdas, seu saldo tinha que ser R$ 20 maior. Veja:
 
-*Pense assim: se você perde R$ 5 todo dia, hoje você está mais pobre. Mas no passado, antes de começar a perder, você estava mais rico. Duas negativas (perder + voltar no tempo) se cancelam e viram positivo!*
+```text
+Há 4 dias: +20
+1 dia depois: +15
+2 dias depois: +10
+3 dias depois: +5
+Hoje: 0
+```
+
+- $-4$: contamos 4 dias para trás;
+- $-5$: subtraímos R$ 5 por dia;
+- $+20$: o saldo há 4 dias era R$ 20 maior.
+
+Assim, voltar no tempo ($-4$) e inverter a situação de perda ($-5$) produz um valor positivo: o saldo anterior era R$ 20 maior do que o saldo atual.
 
 
 
