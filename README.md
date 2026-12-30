@@ -500,3 +500,80 @@ De tal modo que
 ```math
 (-2)+(+5)+(-3)+(+8)+(-6)+(+7) = +9
 ```
+
+Outro exemplo:
+
+```math
+-4+7+2-9-6+8-1
+```
+é possível fazer o cálculo na ordem que os números se apresentam. `-4+7=3`, `3+2=5`, `5-9=-4`, `-4-6=-10`, `-10+8=-2`, `-2-1=-3`
+
+#### Subtração
+No caso da Subtração, eliminamos os parênteses e procedemos da mesma forma da adição. 
+
+```
++(+2)-(-3)-(+5)-(-2)-(+7)
+```
+
+Primeiro vamos eliminar os parênteses cujo sinal que o antecede seja positivo. Na nossa equação, o único valor que corresponde a essa regra é `+(+2)`. Vamos lembrar da regra que se aplica a esse caso:
+
+> Se antes dos parênteses aparecer um sinal positivo elimina-se o mesmo mantendo os sinais dos termos interiores.
+
+Portanto `+(+2)` fica `+2` ou simplesmente `2` como diz a regra que vimos anteriormente:
+
+> Os números positivos podem ser representados sem o sinal de `+`
+
+A equação, portanto, fica assim:
+
+```math
+2-(-3)-(+5)-(-2)-(+7)
+```
+Agora vamos aplicar a regra de eliminação dos parênteses cujo sinal que o antecede é negativo. A regra anteriormente citada para esse caso diz:
+
+Se antes dos parênteses aparecer um sinal negativo elimina-se o mesmo trocando o sinal de cada um dos termos interiores.
+
+Portanto `-(-3)` fica `+3`, `-(+5)` fica `-5`, `-(-2)` fica `+2` e `-(+7)` fica `-7`
+
+A equação fica assim:
+
+```math
+2+3-5+2-7 = -5
+```
+
+Portanto:
+```math
++(+2)-(-3)-(+5)-(-2)-(+7) = -5
+```
+
+Vamos agora ver um exemplo envolvendo somas e subtrações:
+
+```math
+-(-8+4-5)-(-7+4-6-3)+(-2-3+6+9)
+```
+
+Vamos aplicas as regras mencionadas anteriormente para eliminação dos parênteses e que já conhecemos. Vamos começar pelo primeiro conjunto de parênteses `-(-8+4-5)`. Repare que ele começa com um sinal negativo, portanto temos que eliminar o sinal de negativo junto com os parênteses e inverter os sinais internos.
+
+```math
+-(-8+4-5)
+8-4+5 = +9
+```
+
+Vamos ao segundo grupo numérico da equação:
+
+```math
+-(-7+4-6-3)
+7-4+6+3 = +12
+```
+
+Por fim, vamos ao último grupo numérico:
+
+```math
++(-2-3+6+9)
+-2-3+6+9 = +10
+```
+
+Agora é só juntar o resultado das equações dos grupos numéricos dos parênteses:
+
+```
++9+12+10=31 
+```
