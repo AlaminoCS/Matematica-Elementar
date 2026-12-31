@@ -704,3 +704,15 @@ Note que o **dividendo** está negativo, mas a reta numérica é infinita! Se co
 *Voilà*! A progressão matemática na reta numérica nos mostra, mais uma vez, que **número negativo dividido por número negativo resulta em número positivo**.
 
 ![Divisão na reta numérica](https://res.cloudinary.com/uvew14n3/image/upload/v1798738711/870cd8527006aa7841c17d801508a80c.png)
+
+> Atenção! É impossível qualquer divisão cujo **divisor** seja $0$. Veremos mais detalhes sobre isso adiante.
+
+Vamos agora fazer alguns cálculos mais complexos usando as regras conhecidas da multiplicação e da divisão.
+
+$(+3) x (+2) x (+5) x (+2) = $60$ 
+
+Vamos calcular passo a passo pra entendermos como chegamos ao resultado. 
+
+$(+3) x (+2) = +6$ \
+$(+6) x (+5) = +30$ \
+$(+30) x (+2) = +60$ \
