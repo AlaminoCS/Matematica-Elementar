@@ -740,9 +740,16 @@ Desta vez faremos o cálculo dos módulos independentemente dos sinais.
 
 $3 x 1 x 2 x 3 x 1 x 4 = 72$
 
-#### Potenciação
-
-
 Como temos quatro números negativos na equação, então o valor final é positivo, resultando em $(+72)$.
 
- 
+#### Potenciação
+O conceito de potência com expoente natural é um produto de fatores iguais. Vejamos o seguinte exemplo.
+
+Aqui temos o número $2$ multiplicado por ele mesmo quatro vezes. $2 x 2 x 2 x 2$
+Isso pode ser perfeitamente representado por uma expressão de potenciação $(a^n = p)$ onde:
+
+- `a` é a **base** - o número que se repete na multiplicação.
+- `n` é o expoente - a quantidade de vezes que a base se repete.
+- `p` é a potência - o resultado final da equação.
+
+Podemos representar $2 x 2 x 2 x 2$ como $2^4 = 16$.
