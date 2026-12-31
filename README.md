@@ -11,12 +11,12 @@ O professor fez eletrônica na Universidade Federal do Paraná, depois Matemáti
 
 Mas isso é um breve resumo do que é uma fantástica grade curricular desse incrível professor. O *link* no início desta introdução poderá dizer melhor a importância de se ter aulas, ainda que online e com vídeo gravado, do professor Castanheira.
 
-O professor inicia a aula dizendo que, na **Matemática Elementar** que hoje iniciamos, o propósito principal é aprendermos a fazer contas sem o uso da calculadora, pois essa é uma matemática que usaremos um dia. Em exames como o ENADE ou em concursos públicos para instituições importantes, não são fornecidos fórmulas ou calculadoras, restando apenas o raciocínio. Ainda segundo o professor, isso é muito simples e muito fácil, pois é uma questão de hábito. Nesse ponto, colocando minhas próprias considerações e expectativas, o constante uso e treinamento do cérebro, por meio do conhecimento da disciplina e da prática de exercícios, ajudarão tanto no desenvolvimento do raciocínio lógico quanto na resolução de problemas do dia a dia. Acredito ainda que o registro das aulas por meio da escrita destes artigos potencializará esse desenvolvimento.
+O professor inicia a aula dizendo que, na **Matemática Elementar** que hoje iniciamos, o propósito principal é aprendermos a fazer contas sem o uso da calculadora, pois essa é uma matemática que usaremos um dia. Em exames como o ENADE ou em concursos públicos para instituições importantes, não são fornecidas fórmulas ou calculadoras, restando apenas o raciocínio. Ainda segundo o professor, isso é muito simples e muito fácil, pois é uma questão de hábito. Nesse ponto, colocando minhas próprias considerações e expectativas, o constante uso e treinamento do cérebro, por meio do conhecimento da disciplina e da prática de exercícios, ajudarão tanto no desenvolvimento do raciocínio lógico quanto na resolução de problemas do dia a dia. Acredito ainda que o registro das aulas por meio da escrita destes artigos potencializará esse desenvolvimento.
 
 ## AULA 1 - Teoria dos números
-O foco dessa primeira aula estará voltado para o estudo da **Teoria dos Números** e da **Teoria dos Conjuntos**. A matemática faz parte do nosso dia a dia e, por isso, ela é constantemente ensinada no Ensino Fundamental e Médio. Porém, alguns conhecimentos adquiridos se perdem se não forem praticados com certa frequência. Isso, de fato, aconteceu comigo, primeiro porque não dei a devida importância e atenção para as disciplinas aprendidas durante o ensino médio. Tudo o que eu buscava era uma nota suficientemente alta para ser aprovado no bimestre e evitar as aulas de recuperação. Segundo, porque uma vez que finalizei o Ensino Médio não tentei entrar em nenhuma faculdade. 
+O foco dessa primeira aula estará voltado para o estudo da **Teoria dos Números** e da **Teoria dos Conjuntos**. A matemática faz parte do nosso dia a dia e, por isso, ela é constantemente ensinada no Ensino Fundamental e Médio. Porém, alguns conhecimentos adquiridos se perdem se não forem praticados com certa frequência. Isso, de fato, aconteceu comigo, primeiro porque não dei a devida importância e atenção para as disciplinas aprendidas durante o ensino médio. Tudo o que eu buscava era uma nota suficientemente alta para ser aprovado no bimestre e evitar as aulas de recuperação. Segundo, depois que finalizei o Ensino Médio, não tentei entrar em nenhuma faculdade.
 
-Somente em 2024, estimulado pela minha esposa [**Luciene de Fatima Alamino**](https://www.linkedin.com/in/lucienealamino/), iniciei minha primeira faculdade de Análise e Desenvolvimento de Sistemas pela Faculdade Estácio de Sá. Mas havia um problema: entrei com o pensamento de pegar o diploma que me faltava e não necessariamente com o intuito e a seriedade do aprendizado. Senti também que o tecnólogo abordava de forma muito breve e superficial o tema em questão, de modo que, em matérias que envolviam a matemática, eu ficava absolutamente perdido. Principalmente quando precisava ler certas fórmulas, o professor apenas passava a disciplina e eu mal entendia o que estava escrito no exercício. O pensamento vinha naturalmente: "O professor passa esse conteúdo como se eu já soubesse certas coisas há muito tempo e como se isso fosse algo elementar."
+Somente em 2024, estimulado pela minha esposa [**Luciene de Fatima Alamino**](https://www.linkedin.com/in/lucienealamino/), iniciei minha primeira faculdade de Análise e Desenvolvimento de Sistemas pela Faculdade Estácio de Sá. Mas havia um problema: entrei com o pensamento de pegar o diploma que me faltava e não necessariamente com o intuito de aprender e com seriedade. Senti também que o tecnólogo abordava de forma muito breve e superficial o tema em questão, de modo que, em matérias que envolviam a matemática, eu ficava absolutamente perdido. Principalmente quando precisava ler certas fórmulas, o professor apenas passava a disciplina e eu mal entendia o que estava escrito no exercício. O pensamento vinha naturalmente: "O professor passa esse conteúdo como se eu já soubesse certas coisas há muito tempo e como se isso fosse algo elementar."
 
 Muitas coisas aconteceram para que eu chegasse à conclusão de trancar a faculdade, e um dia escrevi sobre isso. Pouco mais de um ano se passou e iniciei a faculdade de Engenharia da Computação pelo Centro **Universitário Internacional (Uninter)**, desta vez com a mentalidade realmente voltada para o conhecimento técnico aprofundado de matérias elementares na **Computação e Desenvolvimento de Software**, como a **Matemática**.
 
@@ -27,7 +27,7 @@ A matemática sistematizou as relações que estabelecemos entre as coisas. Para
 
 Assim como todas as coisas, os números podem também ser divididos em conjuntos. Quando se fala em conjunto, fala-se de um aglomerado de elementos. Os elementos de um conjunto podem ser os mais diversos objetos, de modo que podemos fazer, por exemplo, união e interseção entre conjuntos.
 
-Comecemos pela sua contextualização: qual é o conceito primitivo de conjunto? O conceito primitivo diz simplesmente que conjunto é uma coleção. Um conjunto é um agrupamento de objetos. Os objetos que são foco do nosso estudo podem ser flores, animais, pessoas ou outras coisas. O importante é que esses elementos tenham algo em comum, de modo que possam pertencer a um determinado conjunto. Portanto, se analisarmos flores provenientes de um determinado município, estaremos falando de um conjunto de flores. Essas flores serão conhecidas como elementos do conjunto. Portanto:
+Comecemos pela contextualização: qual é o conceito primitivo de conjunto? O conceito primitivo diz simplesmente que conjunto é uma coleção. Um conjunto é um agrupamento de objetos. Os objetos que são foco do nosso estudo podem ser flores, animais, pessoas ou outras coisas. O importante é que esses elementos tenham algo em comum, de modo que possam pertencer a um determinado conjunto. Portanto, se analisarmos flores provenientes de um determinado município, estaremos falando de um conjunto de flores. Essas flores serão conhecidas como elementos do conjunto. Portanto:
 
 - **Conceito primitivo:** sentido usual da coleção
 - **Definição:** um conjunto é todo agrupamento de "objetos", cujos componentes ou elementos têm alguma característica em comum.
@@ -63,23 +63,23 @@ Vamos organizar os conhecimentos de modo que possamos entender corretamente o qu
 A = {a, e, i, o, u}
 ```
 
-Desse modo, temos que o nome do conjunto é representado pela letra `A` maiúscula, o conjunto é representado pelas chaves `{` e `}` e os elementos são indicados pelas letras `a`, `e`, `i`, `o` e `u` em minúsculo e separados por vírgulas. Observa-se que, como dito anteriormente, se um conjunto é formado por letras, estas devem ser representadas em minúsculo.
+Desse modo, temos que o nome do conjunto é representado pela letra `A` maiúscula, o conjunto é representado pelas chaves `{` e `}` e os elementos são indicados pelas letras `a`, `e`, `i`, `o` e `u` em letras minúsculas e separados por vírgulas. Observa-se que, como dito anteriormente, se um conjunto é formado por letras, estas devem ser representadas em letras minúsculas.
 
 Outra forma de representar um conjunto, como dito anteriormente, é pelo **Diagrama de Venn**, que consiste no desenho de uma linha poligonal fechada, dentro da qual se escrevem os elementos do conjunto em qualquer ordem. Por exemplo, para representar o conjunto A das vogais do nosso alfabeto por meio de um **Diagrama de Venn**, observamos abaixo que o nome do conjunto fica do lado de fora do polígono fechado e os elementos ficam dispersos em qualquer ordem dentro dele.
 
 ![Diagrama de Venn com o conjunto A formado pelas vogais](https://res.cloudinary.com/uvew14n3/image/upload/f_auto,q_auto/06b0d74767f170b7a1dd104ecc2e6951)
 
 #### Relação de pertinência
-Se nós queremos representar que um determinado elemento **pertence** ou não a um conjunto, teremos que usar símbolos de modo que a representação da **pertinência** é o símbolo `∈`. Já a representação de **não pertinência** é feita através do símbolo `∉`.
+Se nós queremos representar que um determinado elemento **pertence** ou não a um conjunto, teremos de usar símbolos: a representação da **pertinência** é o símbolo `∈`. Já a representação de **não pertinência** é feita através do símbolo `∉`.
 
-Por exemplo, dado o conjunto A, cujos elementos são as vogais do alfabeto e são representados por `A = {a, e, i, o, u}` podemos dizer que o elemento `a` pertence `∈` ao conjunto `A` e o elemento `g` não pertence `∉` ao conjunto `A`.
+Por exemplo, dado o conjunto A, cujos elementos são as vogais do alfabeto e são representados por `A = {a, e, i, o, u}`, podemos dizer que o elemento `a` pertence `∈` ao conjunto `A` e o elemento `g` não pertence `∉` ao conjunto `A`.
 
 | Símbolo | Significado | Exemplo |
 | :---: | :--- | :---: |
 | ∈ | Pertence | a ∈ A |
 | ∉ | Não pertence | g ∉ A |
 
-Vamos a outro exemplo. Dado o conjunto B, cujos elementos são os algarismos pares contados de 2 até 10, podemos representar por `B = {2, 4, 6, 8, 10}` e, portanto, podemos afirmar que o elemento `2` pertence `∈` a `B` e o elemento `7` não pertence `∉` a `B`.
+Vamos a outro exemplo. Dado o conjunto B, cujos elementos são os algarismos pares contados de 2 até 10, podemos representar por `B = {2, 4, 6, 8, 10}`, e, portanto, podemos afirmar que o elemento `2` pertence `∈` a `B` e o elemento `7` não pertence `∉` a `B`.
 
 | Símbolo | Significado | Exemplo |
 | :---: | :--- | :---: |
@@ -92,7 +92,7 @@ Logo, se temos um conjunto `B` constituído de vogais e um conjunto `A` constitu
 
 Para expressar a relação existente entre um conjunto e seus subconjuntos, existe a relação de inclusão, que utiliza o símbolo `⊂` para **"inclusão"** ou **"está contido"** e o símbolo `⊄` para **"não inclusão"** ou **"não está contido"**. De tal modo que, se usarmos a expressão "o conjunto `A` está contido `⊂` no conjunto `B`", podemos usar a fórmula `A ⊂ B`. Da mesma forma, se usarmos a expressão "o conjunto `A` não está contido `⊄` no conjunto `B`", podemos usar a fórmula `A ⊄ B`. Ou ainda, podemos dizer que o conjunto **à esquerda** está, ou não, contido no conjunto **à direita** do sinal.
 
-Vamos a um exemplo. Dado que um conjunto `A` contém os elementos `a`, `b` e `c` e o conjunto `B` contém os elementos `a`, `b`, `c`, `d` e `e` então temos:
+Vamos a um exemplo. Dado que um conjunto `A` contém os elementos `a`, `b` e `c` e o conjunto `B` contém os elementos `a`, `b`, `c`, `d` e `e`, então, temos:
 
 ```
 A = {a, b, c}
@@ -129,7 +129,7 @@ C = {x ∈ A | x é ímpar}
 ![Representação dos subconjuntos pares e ímpares definidos por uma propriedade](https://res.cloudinary.com/uvew14n3/image/upload/v1797447945/dd8ec79203686226608a73d16554ca26.png)
 
 ### Na Prática
-Agora falaremos sobre operações com conjuntos, estaremos portanto fazendo uma aplicação. 
+Agora falaremos sobre operações com conjuntos; estaremos, portanto, fazendo uma aplicação.
 
 #### União de Conjuntos
 Vamos começar com a **União** ou **Reunião de conjuntos**. A **reunião de conjuntos** é representada pelo símbolo `∪`. Nesse caso, a **União** de dois ou mais conjuntos será um conjunto cujos elementos pertencem aos conjuntos dados. Se tenho um conjunto `A` e quero unir seus elementos com um conjunto `B`, representamos essa operação por `A ∪ B`. A união desses conjuntos é um conjunto e, por isso, será representada dentro de chaves `{` `}`.
@@ -141,7 +141,7 @@ A leitura de tal notação ficaria assim: a união `∪` dos conjuntos `A` e `B`
 
 Segundo o professor Castanheira, é muito importante que, a partir de agora, o símbolo de união `∪` seja lido como **ou**. Portanto, a leitura da notação `A ∪ B` deixaria de ser `A` **união** `B` e passaria a ser `A` **ou** `B`. A leitura completa da notação fica assim:
 
-Dados os conjuntos `A` ou `∪` `B`, têm-se elementos `x` tais que `|` os elementos `x` pertencem `∈` ao conjunto `A` **ou** os elementos `x` pertencem `∈` ao conjunto `B`.
+Dado o conjunto `A ∪ B`, têm-se elementos `x` tais que `|` os elementos `x` pertencem `∈` ao conjunto `A` **ou** os elementos `x` pertencem `∈` ao conjunto `B`.
 
 Vamos a um exemplo. Dado que temos o conjunto `A` com os elementos `a`, `b`, `c`, `d` e `e` e o conjunto `B` com os elementos `a`, `e`, `i`, `o` e `u`, temos que `A` **ou** (`∪`) `B` tem os elementos `a`, `b`, `c`, `d`, `e`, `i`, `o` e `u` e, portanto, tem a seguinte notação.
 
@@ -180,7 +180,7 @@ Pode-se dizer ainda que a **Interseção de Conjuntos**, em termos didáticos, p
 ![Diagrama da interseção dos conjuntos A e B](https://res.cloudinary.com/uvew14n3/image/upload/v1797545203/a89603e065d7fdf0feb48e810c35bb45.png)
 
 #### Diferença de Conjuntos
-É um novo conjunto formado pelos elementos do primeiro conjunto que não pertencem ao segundo conjunto.
+A diferença é um novo conjunto formado pelos elementos do primeiro conjunto que não pertencem ao segundo conjunto.
 Podemos ler a notação abaixo da seguinte maneira: dada a diferença `-` entre os conjuntos `A` e `B`, temos que `|` o elemento `x` pertence `∈` ao conjunto `A` e o elemento `x` não pertence `∉` ao conjunto `B`.
 ```
 A - B = {x | x ∈ A e x ∉ B}
@@ -210,7 +210,7 @@ $$
 
 Dessa forma, lemos a fórmula da seguinte maneira: a **Complementação** `C` de `A` em relação a `B` é a diferença do conjunto `B` em relação ao conjunto `A`. Portanto, `B - A` é um conjunto que tem elementos `x` tais que `|` os elementos `x` pertencem `∈` ao conjunto `B` e não pertencem `∉` ao conjunto `A`.
 
-Exemplo, dados os conjuntos
+Por exemplo, dados os conjuntos
 
 ```
 A = {1, 2, 3, 4, 5}
@@ -225,7 +225,7 @@ $$
 
 Nota-se que temos aqui a verificação do que existe no conjunto `A` e não existe no conjunto `B`. Você pode fazer a seguinte pergunta para facilitar:
 
-> O que falta em `B` para se chegar em `A` e o que tem em `A` que falta para o `B`?
+> O que falta em `B` para se chegar em `A` e o que há em `A` que falta em `B`?
 
 #### Produto cartesiano
 
@@ -283,7 +283,7 @@ Durante a história da humanidade, algumas formas de representar quantidades for
 
 #### Números Naturais `ℕ`
 
-Os **números naturais** são representados pela letra `ℕ` e são aqueles inteiros que começam do `0` e vão até o infinito. O conjunto dos **números naturais** não contém números negativos.
+Os **números naturais** são representados pela letra `ℕ` e são aqueles inteiros que começam em `0` e vão até o infinito. O conjunto dos **números naturais** não contém números negativos.
 
 ```
 ℕ = {0, 1, 2, 3, 4, 5, ...}
@@ -302,7 +302,7 @@ Os **números inteiros** são representados pela letra `ℤ` e formam o conjunto
 
 Veja que, se os números inteiros `ℤ` são compostos pelos números naturais, então:
 
-> os **números naturais** estão **contidos** em **números inteiros**, logo `ℕ ⊂ ℤ`.
+> os **números naturais** estão **contidos** nos **números inteiros**, logo `ℕ ⊂ ℤ`.
 
 Podemos observar melhor os números inteiros através do estudo da **reta numérica**. Na reta numérica, o zero `0` funciona como ponto de origem, ou **elemento neutro**. Os números positivos ficam à direita do zero e crescem para o infinito, enquanto os números negativos ficam à esquerda do zero e decrescem para o infinito.
 
@@ -332,7 +332,7 @@ E por que o denominador `b` tem que ser diferente de zero?
 
 Para provar isso, podemos considerar o inverso de uma divisão. Lembro que, quando eu estava na terceira série, meu pai me ensinou o conceito de *prova real* para saber se o cálculo da multiplicação ou da divisão estava correto. Por exemplo, sabemos que o resultado da divisão `10/2=5` porque `5*2=10`. Na divisão, `10` é o dividendo, `2` é o divisor e `5` é o quociente. Se pegarmos o quociente `5` e multiplicarmos pelo divisor `2`, chegaremos ao resultado do dividendo `10`. Mas, se fizermos `10/0`, teríamos que encontrar um valor na multiplicação que fizesse com que `x*0=10`. Como todo valor multiplicado por zero é igual a zero, nenhum valor de `x` tornaria a conta verdadeira.
 
-Lembremos ainda que, se os **números racionais** são um conjunto de frações `a/b` e cujos valores `a` e `b` são inteiros, então podemos dizer que os números inteiros `ℤ` estão contidos em `ℚ` de tal forma que `ℤ ⊂ ℚ`. Da mesma forma, os números naturais `ℕ` estão contidos em `ℤ` de tal forma que `ℕ ⊂ ℤ ⊂ ℚ`.
+Lembremos ainda que, se os **números racionais** são um conjunto de frações `a/b`, cujos valores `a` e `b` são inteiros, então podemos dizer que os números inteiros `ℤ` estão contidos em `ℚ` de tal forma que `ℤ ⊂ ℚ`. Da mesma forma, os números naturais `ℕ` estão contidos em `ℤ` de tal forma que `ℕ ⊂ ℤ ⊂ ℚ`.
 
 ![Reta numérica ilustrando a localização dos números racionais](https://res.cloudinary.com/uvew14n3/image/upload/v1797880054/6fe99cdf4235e06afa4cf37cf01ea192.png)
 
@@ -344,9 +344,9 @@ Até aqui, vimos que os **números racionais** resolvem praticamente qualquer pr
 
 Durante muito tempo, acreditou-se que toda medida possível no universo poderia ser escrita como uma fração `a/b` de dois inteiros.
 
-O problema estava quando o resultado de uma equação tinha como resultado um valor com casas decimais cuja sequência não criava um padrão lógico repetível. Tomemos como exemplo o famoso número **pi** `π`, cujo valor aproximado é `3,1415926535`. Na prática, suas casas decimais seguem infinitamente sem formar uma dízima periódica, o que significa que ele não pode ser escrito como uma fração exata `a/b` com dois números inteiros (`b ≠ 0`).
+O problema surgia quando o resultado de uma equação era um valor com casas decimais cuja sequência não criava um padrão lógico repetível. Tomemos como exemplo o famoso número **pi** `π`, cujo valor aproximado é `3,1415926535`. Na prática, suas casas decimais seguem infinitamente sem formar uma dízima periódica, o que significa que ele não pode ser escrito como uma fração exata `a/b` com dois números inteiros (`b ≠ 0`).
 
-Os **números irracionais `𝕀`** surgem exatamente para dar nome a esses números que "escapam" das frações. Vale lembrar que a cadeia de inclusão vai até os racionais sendo que `ℕ ⊂ ℤ ⊂ ℚ`, mas `ℚ` não está contido em `𝕀` `ℚ ⊄ 𝕀`. 
+Os **números irracionais `𝕀`** surgem exatamente para dar nome a esses números que "escapam" das frações. Vale lembrar que a cadeia de inclusão vai até os racionais, e `ℕ ⊂ ℤ ⊂ ℚ`, mas `ℚ` não está contido em `𝕀` `ℚ ⊄ 𝕀`.
 
 > Isso acontece porque os números irracionais são definidos pela impossibilidade de serem escritos como frações de números inteiros.
 
@@ -362,7 +362,7 @@ A representação acima ajuda a visualizar como os números irracionais se distr
 
 #### Números Reais 
 
-O conjunto dos **números reais `ℝ`** é o conjunto de números formados pela união dos **números racionais `ℚ`** e **números irracionais `𝕀`**. 
+O conjunto dOs **números reais `ℝ`** é o conjunto formado pela união dos **números racionais `ℚ`** e **números irracionais `𝕀`**.
 
 ```
 ℝ = ℚ ∪ 𝕀 = {x | x ∈ ℚ ou x ∈ 𝕀}
@@ -370,7 +370,7 @@ O conjunto dos **números reais `ℝ`** é o conjunto de números formados pela 
 
 Eles existem para resolver a separação do degrau anterior: em vez de lidar com duas caixas isoladas (a das frações e a das não frações), juntamos as duas em um único conjunto que preenche todos os pontos da reta numérica sem deixar nenhum buraco. Com os números reais, conseguimos encontrar todos os números na reta numérica, seja o `-3`, `1/2`, `√2` ou mesmo o `π`.
 
-Os números reais resolvem todas as medidas de comprimento, área, tempo e temperatura, mas ainda travam em uma operação algébrica: raízes de índice par de números negativos, como `√-4` pois nenhum número real multiplicado por ele mesmo dá `-4`. Esse limite é o que dá origem aos **Números Complexos `ℂ`**.
+Os números reais resolvem todas as medidas de comprimento, área, tempo e temperatura, mas ainda travam em uma operação algébrica: raízes de índice par de números negativos, como `√-4`, pois nenhum número real multiplicado por ele mesmo dá `-4`. Esse limite é o que dá origem aos **Números Complexos `ℂ`**.
 
 #### Números Complexos `ℂ`
 Os **números complexos** `ℂ` são o conjunto numérico que reúne os **números reais** `ℝ` e os números imaginários, permitindo calcular raízes de índice par de números negativos `√-4`. Eles representam o degrau seguinte na evolução dos conjuntos numéricos: onde a reta real `ℝ` não basta, os complexos expandem a matemática para um plano bidimensional. Onde os **Números Reais** `ℝ` travam?
@@ -380,7 +380,7 @@ Nos números reais, a multiplicação segue a regra de sinais:
 - Positivo `x` Positivo `=` Positivo `2 x 2 = 4`
 - Negativo `x` Negativo `=` Positivo `-2 x -2 = 4`
 
-Por isso, dentro de `ℝ`, **nenhum número elevado ao quadrado dá resultado negativo**. Equações simples como `x^2 + 1 = 0` (ou seja, `x = √-1` simplesmente não têm solução real. A solução pra isso é a **unidade imaginária *`i`*** que veremos mais adiante. De tal modo que os números complexos podem ser representados como:
+Por isso, dentro de `ℝ`, **nenhum número elevado ao quadrado dá resultado negativo**. Equações simples como `x^2 + 1 = 0` (ou seja, `x = √-1`) simplesmente não têm solução real. A solução para isso é a **unidade imaginária *`i`*** que veremos mais adiante. De tal modo que os números complexos podem ser representados como:
 
 ```
 ℂ = {a + b * i} onde i = √-1
@@ -396,7 +396,7 @@ z = a + bi
 - `b` é um número real (chamado de parte imaginária de `z`).
 - `i` é a unidade imaginária.
 
-Enquanto os números reais cabem inteiros em uma única linha (a reta real), os números complexos precisam de duas dimensões para serem desenhados, formando o chamado **Plano de Argand-Gauss**:
+Enquanto os números reais cabem em uma única linha (a reta real), os números complexos precisam de duas dimensões para serem desenhados, formando o chamado **Plano de Argand-Gauss**:
 
 - Eixo horizontal: Representa a parte real `a`.
 - Eixo vertical: Representa a parte imaginária `b`.
@@ -406,20 +406,20 @@ Assim, um número complexo deixa de ser apenas um ponto numa linha e passa a ser
 ![Números complexos](https://res.cloudinary.com/uvew14n3/image/upload/v1797889847/adfc106af17b926d91b57b507f5a7531.png)
 
 ### Tema 2 - Números Relativos
-Na matemática escola, o termo **Números Relativos** aparece com mais frequência como **números inteiros relativos** para designar o conjunto dos números inteiros, mas também pode ser estendido aos racionais e reais. Eles são chamados de **números relativos** porque seu valor e significado dependem diretamente da relação com um ponto de referência, geralmente o zero.
+Na matemática escolar, o termo **Números Relativos** aparece com mais frequência como **números inteiros relativos** para designar o conjunto dos números inteiros, mas também pode ser estendido aos racionais e reais. Eles são chamados de **números relativos** porque seu valor e significado dependem diretamente da relação com um ponto de referência, geralmente o zero.
 
-A relação dos números relativos deveu-se à necessidade de se realizar operações que não tinham respostas no conjunto dos números naturais, ou seja, o conjunto `ℕ = {0, 1, 2, 3, 4, 5...}`. Por exemplo, se eu tenho **R$ 4,00** e gasto **R$ 7,0** é claro que isso só é possível se eu ficar devendo **R$ 3,00**. Mas como representar esse valor em matemática? Situações como esta motivo a criação de um novo conjunto de números tomando-se o zero como referência e convencionou-se que os números inteiros que ficassem à direita do zero seriam chamados de positivos e os que ficassem à esquerda do zero seria chamados de negativos. Como vimos, esse conjunto de números tem a representação `ℤ = {...-3, -2, -1, 0, 1, 2, 3...}`.
+A relação dos números relativos deveu-se à necessidade de se realizar operações que não tinham respostas no conjunto dos números naturais, ou seja, o conjunto `ℕ = {0, 1, 2, 3, 4, 5...}`. Por exemplo, se eu tenho **R$ 4,00** e gasto **R$ 7,00**, é claro que isso só é possível se eu ficar devendo **R$ 3,00**. Mas como representar esse valor em matemática? Situações como esta motivaram a criação de um novo conjunto de números; tomando-se o zero como referência, convencionou-se que os números inteiros que ficassem à direita do zero seriam chamados de positivos e os que ficassem à esquerda do zero seriam chamados de negativos. Como vimos, esse conjunto de números tem a representação `ℤ = {...-3, -2, -1, 0, 1, 2, 3...}`.
 
 [Algumas considerações importantes:](https://www.youtube.com/playlist?list=PLNLmsKDrLE052r7OyW6Tye-paghiRUo77)
 
 - O zero não tem valor positivo ou negativo.
-- Os números positivos podem ser representados sem o sinal de `+`
+- Os números positivos podem ser representados sem o sinal de `+`.
 - O maior número será sempre aquele que estiver mais à direita na reta matemática em relação ao zero.
 - Todo número positivo é maior que zero e todo número negativo é menor que zero.
-- O módulo ou valor absoluto de um número inteiro é a quantidade de unidades representadas por este número e independente do sinal. É representado entre duas barras verticais. Exemplo, o módulo de `|+5| = 5`, `|-3| = 3`, `|7| = 7`.
-- Dois números são simétricos quando possuem o mesmo módulo e sinais diferentes. `+3` e `-3` tem o mesmo módulo `3` e portanto são simétricos.
+- O módulo ou valor absoluto de um número inteiro é a quantidade de unidades representadas por este número e independentemente do sinal. É representado entre duas barras verticais. Exemplo, o módulo de `|+5| = 5`, `|-3| = 3`, `|7| = 7`.
+- Dois números são simétricos quando possuem o mesmo módulo e sinais diferentes. `+3` e `-3` têm o mesmo módulo `3` e, portanto, são simétricos.
 - O módulo ou valor absoluto de zero é zero.
-- Para eliminar o parênteses de uma expressão temos que proceder da seguinte forma: 
+- Para eliminar os parênteses de uma expressão temos que proceder da seguinte forma:
   * Se antes dos parênteses aparecer um sinal positivo elimina-se o mesmo mantendo os sinais dos termos interiores.
   `+(-3+5-8+7)=` fica `-3+5-8+7`.
   * Se antes dos parênteses aparecer um sinal negativo elimina-se o mesmo trocando o sinal de cada um dos termos interiores.
@@ -437,7 +437,7 @@ Exemplo:
 +(+3)+(+5)+(+9)+(+6)+(+3)
 ```
 
-Vamos lembrar das considerações importantes que citamoo sobre o uso do sinal positivo aparecer antes dos parênteses. 
+Vamos lembrar das considerações importantes que citamos sobre o uso do sinal positivo aparecer antes dos parênteses.
 
 > Se antes dos parênteses aparecer um sinal positivo elimina-se o mesmo mantendo os sinais dos termos interiores.
 
@@ -445,13 +445,13 @@ Vamos lembrar das considerações importantes que citamoo sobre o uso do sinal p
 (+3)(+5)(+9)(+6)(+3)
 ```
 
-Uma vez removido o sinal positivo antes do parênteses e mantido os sinais interiores de cada um dos termos, podemos remover o parênteses.
+Uma vez removido o sinal positivo antes dos parênteses e mantidos os sinais interiores de cada um dos termos, podemos remover os parênteses.
 
 ```math
 +3+5+9+6+3 = +26
 ```
 
-Veja que o resultado da equação é `+26`, como números positivos podem ser representados sem o sinal de mais, como está descrito na consideração abaixo:
+Veja que o resultado da equação é `+26`. Como números positivos podem ser representados sem o sinal de mais, como está descrito na consideração abaixo:
 
 > Os números positivos podem ser representados sem o sinal de `+`.
 
@@ -495,7 +495,7 @@ O resultado final virá da subtração entre os dois valores encontrados e mante
 20-11 = 9
 ```
 
-De tal modo que
+De tal modo que:
 
 ```math
 (-2)+(+5)+(-3)+(+8)+(-6)+(+7) = +9
@@ -506,16 +506,16 @@ Outro exemplo:
 ```math
 -4+7+2-9-6+8-1
 ```
-é possível fazer o cálculo na ordem que os números se apresentam. `-4+7=3`, `3+2=5`, `5-9=-4`, `-4-6=-10`, `-10+8=-2`, `-2-1=-3`
+É possível fazer o cálculo na ordem que os números se apresentam. `-4+7=3`, `3+2=5`, `5-9=-4`, `-4-6=-10`, `-10+8=-2`, `-2-1=-3.`
 
 #### Subtração
-No caso da Subtração, eliminamos os parênteses e procedemos da mesma forma da adição. 
+No caso da Subtração, eliminamos os parênteses e procedemos da mesma forma que na adição.
 
 ```
 +(+2)-(-3)-(+5)-(-2)-(+7)
 ```
 
-Primeiro vamos eliminar os parênteses cujo sinal que o antecede seja positivo. Na nossa equação, o único valor que corresponde a essa regra é `+(+2)`. Vamos lembrar da regra que se aplica a esse caso:
+Primeiro vamos eliminar os parênteses precedidos por um sinal positivo. Na nossa equação, o único valor que corresponde a essa regra é `+(+2)`. Vamos lembrar da regra que se aplica a esse caso:
 
 > Se antes dos parênteses aparecer um sinal positivo elimina-se o mesmo mantendo os sinais dos termos interiores.
 
@@ -528,11 +528,11 @@ A equação, portanto, fica assim:
 ```math
 2-(-3)-(+5)-(-2)-(+7)
 ```
-Agora vamos aplicar a regra de eliminação dos parênteses cujo sinal que o antecede é negativo. A regra anteriormente citada para esse caso diz:
+Agora vamos aplicar a regra de eliminação dos parênteses precedidos por um sinal negativo. A regra anteriormente citada para esse caso diz:
 
 Se antes dos parênteses aparecer um sinal negativo elimina-se o mesmo trocando o sinal de cada um dos termos interiores.
 
-Portanto `-(-3)` fica `+3`, `-(+5)` fica `-5`, `-(-2)` fica `+2` e `-(+7)` fica `-7`
+Portanto `-(-3)` fica `+3`, `-(+5)` fica `-5`, `-(-2)` fica `+2` e `-(+7)` fica `-7`.
 
 A equação fica assim:
 
@@ -551,7 +551,7 @@ Vamos agora ver um exemplo envolvendo somas e subtrações:
 -(-8+4-5)-(-7+4-6-3)+(-2-3+6+9)
 ```
 
-Vamos aplicas as regras mencionadas anteriormente para eliminação dos parênteses e que já conhecemos. Vamos começar pelo primeiro conjunto de parênteses `-(-8+4-5)`. Repare que ele começa com um sinal negativo, portanto temos que eliminar o sinal de negativo junto com os parênteses e inverter os sinais internos.
+Vamos aplicar as regras mencionadas anteriormente para eliminação dos parênteses e que já conhecemos. Vamos começar pelo primeiro conjunto de parênteses `-(-8+4-5)`. Repare que ele começa com um sinal negativo, portanto temos que eliminar o sinal de negativo junto com os parênteses e inverter os sinais internos.
 
 ```math
 -(-8+4-5)
@@ -579,15 +579,15 @@ Agora é só juntar o resultado das equações dos grupos numéricos dos parênt
 ```
 
 #### Multiplicação e Divisão
-A regra de sinais para multiplicação e divisão é a mesma. Se os sinais dos números inteiros relativos forem iguais o sinal será positivo. Se os sinais forem diferentes o resultado será negativo. Portanto, pra multiplicar ou dividir dois números relativos, basta multiplicar ou dividir os módulos e observar a regra de sinais.
+A regra de sinais para multiplicação e divisão é a mesma. Se os sinais dos números inteiros relativos forem iguais o sinal será positivo. Se os sinais forem diferentes o resultado será negativo. Portanto, para multiplicar ou dividir dois números relativos, basta multiplicar ou dividir os módulos e observar a regra de sinais.
 
-Vejamos alguns exemplos
+Vejamos alguns exemplos.
 
 ```math
 (+4).(+5)= +20
 ```
 
-O primeiro é muito simples e já vimos isso nas aulas de tabuada do ensino primário. Agora vamos multiplicar dois números inteiros negativos, ou seja, posicionado à esquerda do zero.
+O primeiro é muito simples e já vimos isso nas aulas de tabuada do ensino primário. Agora vamos multiplicar dois números inteiros negativos, ou seja, posicionados à esquerda do zero.
 
 ```math
 (-3).(-5)= +15
@@ -608,7 +608,7 @@ Por que multiplicar dois números negativos resulta em um número positivo? Pode
 | $+3$ | $+1$ | $+3$ |
 | $+3$ | $0$ | $0$ |
 
-Veja que com essa tabela da tabuada do três, vemos uma progressão do maior **multiplicador** $5$ para o menor **multiplicador** $0$. O **produto**, como se pode notar, é um decréscimo de $3$ em $3$, já que o **multiplicando**  é $3$. Mas, como se sabe, a reta numérica é infinita, tanto para números positivos quanto números negativos. Portanto, se a o multiplicador começou em $5$ e continuou até $0$, é natural pensar que os próximos números serão uma progressão negativa. Logo;
+Veja que com essa tabela da tabuada do três, vemos uma progressão do maior **multiplicador** $5$ para o menor **multiplicador** $0$. O **produto**, como se pode notar, é um decréscimo de $3$ em $3$, já que o **multiplicando**  é $3$. Mas, como se sabe, a reta numérica é infinita, tanto para números positivos quanto números negativos. Portanto, se o multiplicador começou em $5$ e continuou até $0$, é natural pensar que os próximos números serão uma progressão negativa. Logo,
 
 | Multiplicando | Multiplicador | Produto |
 | :--- | :--- | :--- |
@@ -619,7 +619,7 @@ Veja que com essa tabela da tabuada do três, vemos uma progressão do maior **m
 | $+3$ | $-5$ | $-15$ |
 | $+3$ | $-6$ | $-18$ |
 
-Veja que dessa forma, conseguimos entender o motivo pela qual **quando multiplicamos números positivos temos como resultado um valor positivo** e **quando multiplicamos números positivos por negativos temos como resultado um valor negativo**. É a reta numérica mostrando a localização dos números e provando a regra descrita.
+Veja que dessa forma, conseguimos entender o motivo pelo qual **quando multiplicamos números positivos temos como resultado um valor positivo** e **quando multiplicamos números positivos por negativos temos como resultado um valor negativo**. É a reta numérica mostrando a localização dos números e provando a regra descrita.
 
 ![Reta numérica da tabuada do três](https://res.cloudinary.com/uvew14n3/image/upload/v1798722598/5b104107f5dc340d85f1a1e68a691349.png)
 
@@ -634,11 +634,11 @@ Vamos continuar a progressão matemática na nossa reta numérica, mas desta vez
 | $-3$ | $+1$ | $-3$ |
 | $-3$ | $0$ | $0$ |
 
-Veja que se temos um valor negativo multiplicando um valor positivo o resultado será negativo, como previsto na tabela anterior. Não importa a ordem, se o número negativo for o **multiplicando** ou o **multiplicador** e **produto** sempre será negativo e terá o mesmo valor o que explica a máxima:
+Veja que se temos um valor negativo multiplicando um valor positivo o resultado será negativo, como previsto na tabela anterior. Não importa a ordem, se o número negativo for o **multiplicando** ou o **multiplicador**, o **produto** sempre será negativo e terá o mesmo valor, o que explica a máxima:
 
 > A ordem dos fatores não altera o produto.
 
-Note também que continuamos a mesma lógica das tabelas anteriores onde o multiplicador está na ordem decrescente. Começamos com o multiplicador na com o valor $5$ e regredimos até o valor $0$. Logo, é natural que a continuação dessa tabela seja a continuação regressiva do multiplicador.
+Note também que continuamos a mesma lógica das tabelas anteriores onde o multiplicador está na ordem decrescente. Começamos com o multiplicador com o valor $5$ e regredimos até o valor $0$. Logo, é natural que a continuação dessa tabela seja a continuação regressiva do multiplicador.
 
 | Multiplicando | Multiplicador | Produto |
 | :--- | :--- | :--- |
@@ -649,7 +649,7 @@ Note também que continuamos a mesma lógica das tabelas anteriores onde o multi
 | $-3$ | $-5$ | $+15$ |
 | $-3$ | $-6$ | $+18$ |
 
-*Voilá!* Prosseguimos na reta numérica e agora vemos porque quando dois números são negativos o valor retornado é positivo. A máxima da multiplicação de números inteiros relativos é:
+*Voilà!* Prosseguimos na reta numérica e agora vemos porque quando dois números são negativos o valor retornado é positivo. A máxima da multiplicação de números inteiros relativos é:
 
 > Sinais iguais retornam valor positivo e sinais diferentes retornam valor negativo.
 
@@ -668,7 +668,7 @@ Para manter a mesma estrutura visual e lógica que você criou, vamos fixar o **
 | $+3$ | $+3$ | $+1$ |
 | $0$ | $+3$ | $0$ |
 
-Aqui a regra se aplica da seguinte maneira vamos iniciar com o cálculo $15÷3$ ou $15/3$. É a máxima de $a/b$ sendo que $b$ nunca pode ser $0$. Se o **divisor** é $3$, vamos regredir o **dividendo** de $3$ em $3$ até chegar em $0$. Curiosamente, o **quociente** continua regredindo de $1$ em $1$. Mas a reta numérica não para no zero do nosso dividendo. 
+Aqui a regra se aplica da seguinte maneira: vamos iniciar com o cálculo $15÷3$ ou $15/3$. É a máxima de $a/b$ sendo que $b$ nunca pode ser $0$. Se o **divisor** é $3$, vamos regredir o **dividendo** de $3$ em $3$ até chegar em $0$. Curiosamente, o **quociente** continua regredindo de $1$ em $1$. Mas a reta numérica não para no zero do nosso dividendo.
 
 | Dividendo | Divisor | Quociente |
 | :--- | :--- | :--- |
@@ -691,7 +691,7 @@ Agora vamos aplicar a mesma lógica, mas fixando o **divisor** como negativo $(-
 | $+3$ | $-3$ | $-1$ |
 | $0$ | $-3$ | $0$ |
 
-Note que o **dividendo** está negativo, mas a reta numérica é infinita! Se continuarmos a regredir o **dividendo** de $3$ em $3$ (entrando nos números negativos), o **quociente** continuará sua progressão de $1$ em $1$. Como ele estava em $-1$ e subindo (diminuindo em magnitude negativa, ou seja, indo em direção ao positivo) veja o que acontece:
+Note que o **dividendo** está negativo, mas a reta numérica é infinita! Se continuarmos a regredir o **dividendo** de $3$ em $3$ (entrando nos números negativos), o **quociente** continuará sua progressão de $1$ em $1$. Como ele estava em $-1$ e subindo (diminuindo em magnitude negativa, ou seja, indo em direção ao positivo), veja o que acontece:
 
 | Dividendo | Divisor | Quociente |
 | :--- | :--- | :--- |
@@ -711,17 +711,17 @@ Vamos agora fazer alguns cálculos mais complexos usando as regras conhecidas da
 
 $(+3) x (+2) x (+5) x (+2) = $60$ 
 
-Vamos calcular passo a passo pra entendermos como chegamos ao resultado. 
+Vamos calcular passo a passo para entendermos como chegamos ao resultado.
 
 $(+3) x (+2) = +6$ \
 $(+6) x (+5) = +30$ \
 $(+30) x (+2) = +60$ \
 
-Façamos agora um cálculo de multiplicação com números negativos
+Façamos agora um cálculo de multiplicação com números negativos.
 
 $(-2) x (-1) x (-3) x (-2) x (-4) = -48$
 
-Vamos calcular passo a passo pra entendermos como chegamos ao resultado. 
+Vamos calcular passo a passo para entendermos como chegamos ao resultado.
 
 $(-2) x (-1) = +2$ \
 $(+2) x (-3) = -6$ \
@@ -736,12 +736,12 @@ Vamos a mais um exemplo:
 
 $(-3) x (-1) x (+2) x (-3) x (-1) x (44)$
 
-Desta vez faremos o cálculo dos módulos independente dos sinais.
+Desta vez faremos o cálculo dos módulos independentemente dos sinais.
 
 $3 x 1 x 2 x 3 x 1 x 4 = 72$
 
 #### Potenciação
 
 
-Como temos quatro números negativos na equação então o valor final é positivo resultando em $(+72)$.
+Como temos quatro números negativos na equação, então o valor final é positivo, resultando em $(+72)$.
 
