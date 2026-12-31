@@ -638,7 +638,7 @@ Veja que se temos um valor negativo multiplicando um valor positivo o resultado 
 
 > A ordem dos fatores não altera o produto.
 
-Note também, que continuamos a mesma lógica das tabelas anteriores onde o multiplicador está na ordem decrescente. Começamos com o multiplicador na com o valor $5$ e regredimos até o valor $0$. Logo, é natural que a continuação dessa tabela seja a continuação regressiva do multiplicador.
+Note também que continuamos a mesma lógica das tabelas anteriores onde o multiplicador está na ordem decrescente. Começamos com o multiplicador na com o valor $5$ e regredimos até o valor $0$. Logo, é natural que a continuação dessa tabela seja a continuação regressiva do multiplicador.
 
 | Multiplicando | Multiplicador | Produto |
 | :--- | :--- | :--- |
