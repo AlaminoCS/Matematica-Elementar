@@ -651,4 +651,6 @@ Note também que continuamos a mesma lógica das tabelas anteriores onde o multi
 
 *Voilá!* Prosseguimos na reta numérica e agora vemos porque quando dois números são negativos o valor retornado é positivo. A máxima da multiplicação de números inteiros relativos é:
 
-> Sinais iguais retornam valor positivo e sinais diferentes retornar valor negativo.
+> Sinais iguais retornam valor positivo e sinais diferentes retornam valor negativo.
+
+![Reta numérica da tabuada do três](https://res.cloudinary.com/uvew14n3/image/upload/v1798723778/26cdbcc91b57435a79a3b6345734cd5f.png)
