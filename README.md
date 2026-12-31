@@ -702,3 +702,5 @@ Note que o **dividendo** está negativo, mas a reta numérica é infinita! Se co
 | $-15$ | $-3$ | $+5$ |
 
 *Voilà*! A progressão matemática na reta numérica nos mostra, mais uma vez, que **número negativo dividido por número negativo resulta em número positivo**.
+
+![Divisão na reta numérica](https://res.cloudinary.com/uvew14n3/image/upload/v1798738711/870cd8527006aa7841c17d801508a80c.png)
