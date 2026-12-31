@@ -716,3 +716,29 @@ Vamos calcular passo a passo pra entendermos como chegamos ao resultado.
 $(+3) x (+2) = +6$ \
 $(+6) x (+5) = +30$ \
 $(+30) x (+2) = +60$ \
+
+Façamos agora um cálculo de multiplicação com números negativos
+
+$(-2) x (-1) x (-3) x (-2) x (-4) = -48$
+
+Vamos calcular passo a passo pra entendermos como chegamos ao resultado. 
+
+$(-2) x (-1) = +2$ \
+$(+2) x (-3) = -6$ \
+$(-6) x (-2) = +12$ \
+$(+12) x (-4) = -48$ \
+
+Outra maneira de se calcular essa equação seria fazendo a multiplicação dos módulos sem considerar os sinais.
+
+$2 x 1 x 3 x 2 x 4 = 48$ e então contamos a quantidade de números negativos da fórmula. Como originalmente temos cinco números negativos o resultado da equação é negativo $(-48)$.
+
+Vamos a mais um exemplo:
+
+$(-3) x (-1) x (+2) x (-3) x (-1) x (44)$
+
+Desta vez faremos o cálculo dos módulos independente dos sinais.
+
+$3 x 1 x 2 x 3 x 1 x 4 = 72$
+
+Como temos quatro números negativos na equação então o valor final é positivo resultando em $(+72)$.
+
