@@ -597,92 +597,26 @@ O primeiro é muito simples e já vimos isso nas aulas de tabuada do ensino prim
 
 > Sinais iguais, **positivo**. Sinais diferentes, **negativo**.
 
-Por que multiplicar dois números negativos resulta em um número positivo? Podemos entender isso pensando em uma situação que varia ao longo do tempo.
+Por que multiplicar dois números negativos resulta em um número positivo? Podemos entender isso analisando a tabuada.
 
-Considere estas convenções:
+| Multiplicando | Multiplicador | Produto |
+| :--- | :--- | :--- |
+| $+3$ | $+5$ | $+15$ |
+| $+3$ | $+4$ | $+12$ |
+| $+3$ | $+3$ | $+9$ |
+| $+3$ | $+2$ | $+6$ |
+| $+3$ | $+1$ | $+3$ |
+| $+3$ | $0$ | $0$ |
 
-| Situação | Sinal |
-| :--- | :--- |
-| Ganhar R$ 5 por dia | $+5$ |
-| Perder R$ 5 por dia | $-5$ |
-| Olhar para um período que começa no futuro | $+4$ dias |
-| Olhar para um período que terminou há 4 dias | $-4$ dias |
+Veja que com essa tabela da tabuada do três, vemos uma progressão do maior **multiplicador** $5$ para o menor **multiplicador** $0$. O **produto**, como se pode notar, é um decréscimo de $3$ em $3$, já que o **multiplicando**  é $3$. Mas, como se sabe, a reta numérica é infinita, tanto para números positivos quanto números negativos. Portanto, se a o multiplicador começou em $5$ e continuou até $0$, é natural pensar que os próximos números serão uma progressão negativa. Logo;
 
-O sinal do primeiro fator indica a direção do período em relação a hoje: positivo é futuro e negativo é passado. O sinal do segundo fator indica se o saldo aumenta ou diminui por dia.
+| Multiplicando | Multiplicador | Produto |
+| :--- | :--- | :--- |
+| $+3$ | $-1$ | $-3$ |
+| $+3$ | $-2$ | $-6$ |
+| $+3$ | $-3$ | $-9$ |
+| $+3$ | $-7$ | $-12$ |
+| $+3$ | $-5$ | $-15$ |
+| $+3$ | $-6$ | $-18$ |
 
-Em todos os casos abaixo, vamos comparar o valor do período considerado com o valor de hoje, supondo que não haja outras alterações no saldo.
-
-##### Caso 1: ganhar no futuro
-
-```math
-(+4) · (+5) = +20
-```
-
-Se você ganhar R$ 5 por dia durante os próximos 4 dias, terá R$ 20 a mais ao final desse período.
-
-- $+4$: olhar 4 dias para o futuro;
-- $+5$: ganhar R$ 5 por dia;
-- $+20$: o saldo ficará R$ 20 maior.
-
-##### Caso 2: perder no futuro
-
-```math
-(+4) · (-5) = -20
-```
-
-Se você perder R$ 5 por dia durante os próximos 4 dias, terá R$ 20 a menos ao final desse período.
-
-- $+4$: olhar 4 dias para o futuro;
-- $-5$: perder R$ 5 por dia;
-- $-20$: o saldo ficará R$ 20 menor.
-
-##### Caso 3: ganhar no passado
-
-```math
-(-4) · (+5) = -20
-```
-
-Imagine que hoje seu saldo seja R$ 0 e que você ganhou R$ 5 por dia durante os últimos 4 dias.
-
-Há 4 dias, antes de receber esses ganhos, seu saldo tinha que ser R$ 20 menor. Veja:
-
-```text
-Há 4 dias: -20
-1 dia depois: -15
-2 dias depois: -10
-3 dias depois: -5
-Hoje: 0
-```
-
-- $-4$: contamos 4 dias para trás;
-- $+5$: somamos R$ 5 por dia;
-- $-20$: o saldo há 4 dias era R$ 20 menor.
-
-Portanto, multiplicar por $-4$ significa contar 4 dias no sentido contrário: o valor de $-20$ é o saldo que havia antes dos quatro ganhos de R$ 5.
-
-##### Caso 4: perder no passado
-
-```math
-(-4) · (-5) = +20
-```
-
-Agora imagine que hoje seu saldo seja R$ 0 e que você perdeu R$ 5 por dia durante os últimos 4 dias.
-
-Há 4 dias, antes de sofrer essas perdas, seu saldo tinha que ser R$ 20 maior. Veja:
-
-```text
-Há 4 dias: +20
-1 dia depois: +15
-2 dias depois: +10
-3 dias depois: +5
-Hoje: 0
-```
-
-- $-4$: contamos 4 dias para trás;
-- $-5$: subtraímos R$ 5 por dia;
-- $+20$: o saldo há 4 dias era R$ 20 maior.
-
-Assim, voltar no tempo ($-4$) e inverter a situação de perda ($-5$) produz um valor positivo: o saldo anterior era R$ 20 maior do que o saldo atual.
-
-![Reta numérica da multiplicação](https://res.cloudinary.com/uvew14n3/image/upload/v1798664855/6e86aaf6dbc7335756b6129169391742.png)
-
+Veja que dessa forma, conseguimos entender o motivo pela qual quando multiplicamos números positivos temos como resultado um valor positivo e quando multiplicamos números positivos por negativos temos como resultado um valor negativo. É a reta numérica mostrando a localização dos números e provando a regra descrita.
