@@ -654,3 +654,6 @@ Note também que continuamos a mesma lógica das tabelas anteriores onde o multi
 > Sinais iguais retornam valor positivo e sinais diferentes retornam valor negativo.
 
 ![Reta numérica da tabuada do três](https://res.cloudinary.com/uvew14n3/image/upload/v1798723778/26cdbcc91b57435a79a3b6345734cd5f.png)
+
+Conseguimos ver o mesmo comportamento na **divisão**. 
+
