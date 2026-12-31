@@ -620,3 +620,5 @@ Veja que com essa tabela da tabuada do três, vemos uma progressão do maior **m
 | $+3$ | $-6$ | $-18$ |
 
 Veja que dessa forma, conseguimos entender o motivo pela qual quando multiplicamos números positivos temos como resultado um valor positivo e quando multiplicamos números positivos por negativos temos como resultado um valor negativo. É a reta numérica mostrando a localização dos números e provando a regra descrita.
+
+![Reta numérica da tabuada do três](https://res.cloudinary.com/uvew14n3/image/upload/v1798722598/5b104107f5dc340d85f1a1e68a691349.png)
