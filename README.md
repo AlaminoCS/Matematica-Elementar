@@ -655,5 +655,50 @@ Note também que continuamos a mesma lógica das tabelas anteriores onde o multi
 
 ![Reta numérica da tabuada do três](https://res.cloudinary.com/uvew14n3/image/upload/v1798723778/26cdbcc91b57435a79a3b6345734cd5f.png)
 
-Conseguimos ver o mesmo comportamento na **divisão**. 
+Como a **divisão** é a operação inversa da multiplicação, então a lógica da progressão funciona perfeitamente. Se $3×5=15$, então $15÷3=5$.
 
+Para manter a mesma estrutura visual e lógica que você criou, vamos fixar o **Divisor** (assim como fixamos o Multiplicando) e variar o **Dividendo** (assim como variamos o Multiplicador), observando o que acontece com o **Quociente**.
+
+| Dividendo | Divisor | Quociente |
+| :--- | :--- | :--- |
+| $+15$ | $+3$ | $+5$ |
+| $+12$ | $+3$ | $+4$ |
+| $+9$ | $+3$ | $+3$ |
+| $+6$ | $+3$ | $+2$ |
+| $+3$ | $+3$ | $+1$ |
+| $0$ | $+3$ | $0$ |
+
+Aqui a regra se aplica da seguinte maneira vamos iniciar com o cálculo $15÷3$ ou $15/3$. É a máxima de $a/b$ sendo que $b$ nunca pode ser $0$. Se o **divisor** é $3$, vamos regredir o **dividendo** de $3$ em $3$ até chegar em $0$. Curiosamente, o **quociente** continua regredindo de $1$ em $1$. Mas a reta numérica não para no zero do nosso dividendo. 
+
+| Dividendo | Divisor | Quociente |
+| :--- | :--- | :--- |
+| $-3$ | $+3$ | $-1$ |
+| $-6$ | $+3$ | $-2$ |
+| $-9$ | $+3$ | $-3$ |
+| $-12$ | $+3$ | $-4$ |
+| $-15$ | $+3$ | $-5$ |
+
+Isso prova que **número negativo dividido por número positivo tem como resultado um número negativo**.
+
+Agora vamos aplicar a mesma lógica, mas fixando o **divisor** como negativo $(-3)$. Vamos começar com o **dividendo** positivo e regredir.
+
+| Dividendo | Divisor | Quociente |
+| :--- | :--- | :--- |
+| $+15$ | $-3$ | $-5$ |
+| $+12$ | $-3$ | $-4$ |
+| $+9$ | $-3$ | $-3$ |
+| $+6$ | $-3$ | $-2$ |
+| $+3$ | $-3$ | $-1$ |
+| $0$ | $-3$ | $0$ |
+
+Note que o **dividendo** está negativo, mas a reta numérica é infinita! Se continuarmos a regredir o **dividendo** de $3$ em $3$ (entrando nos números negativos), o **quociente** continuará sua progressão de $1$ em $1$. Como ele estava em $-1$ e subindo (diminuindo em magnitude negativa, ou seja, indo em direção ao positivo) veja o que acontece:
+
+| Dividendo | Divisor | Quociente |
+| :--- | :--- | :--- |
+| $-3$ | $-3$ | $+1$ |
+| $-6$ | $-3$ | $+2$ |
+| $-9$ | $-3$ | $+3$ |
+| $-12$ | $-3$ | $+4$ |
+| $-15$ | $-3$ | $+5$ |
+
+*Voilà*! A progressão matemática na reta numérica nos mostra, mais uma vez, que **número negativo dividido por número negativo resulta em número positivo**.
