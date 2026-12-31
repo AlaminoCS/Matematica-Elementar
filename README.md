@@ -619,6 +619,36 @@ Veja que com essa tabela da tabuada do três, vemos uma progressão do maior **m
 | $+3$ | $-5$ | $-15$ |
 | $+3$ | $-6$ | $-18$ |
 
-Veja que dessa forma, conseguimos entender o motivo pela qual quando multiplicamos números positivos temos como resultado um valor positivo e quando multiplicamos números positivos por negativos temos como resultado um valor negativo. É a reta numérica mostrando a localização dos números e provando a regra descrita.
+Veja que dessa forma, conseguimos entender o motivo pela qual **quando multiplicamos números positivos temos como resultado um valor positivo** e **quando multiplicamos números positivos por negativos temos como resultado um valor negativo**. É a reta numérica mostrando a localização dos números e provando a regra descrita.
 
 ![Reta numérica da tabuada do três](https://res.cloudinary.com/uvew14n3/image/upload/v1798722598/5b104107f5dc340d85f1a1e68a691349.png)
+
+Vamos continuar a progressão matemática na nossa reta numérica, mas desta vez o **multiplicando** será negativo.
+
+| Multiplicando | Multiplicador | Produto |
+| :--- | :--- | :--- |
+| $-3$ | $+5$ | $-15$ |
+| $-3$ | $+4$ | $-12$ |
+| $-3$ | $+3$ | $-9$ |
+| $-3$ | $+2$ | $-6$ |
+| $-3$ | $+1$ | $-3$ |
+| $-3$ | $0$ | $0$ |
+
+Veja que se temos um valor negativo multiplicando um valor positivo o resultado será negativo, como previsto na tabela anterior. Não importa a ordem, se o número negativo for o **multiplicando** ou o **multiplicador** e **produto** sempre será negativo e terá o mesmo valor o que explica a máxima:
+
+> A ordem dos fatores não altera o produto.
+
+Note também, que continuamos a mesma lógica das tabelas anteriores onde o multiplicador está na ordem decrescente. Começamos com o multiplicador na com o valor $5$ e regredimos até o valor $0$. Logo, é natural que a continuação dessa tabela seja a continuação regressiva do multiplicador.
+
+| Multiplicando | Multiplicador | Produto |
+| :--- | :--- | :--- |
+| $-3$ | $-1$ | $+3$ |
+| $-3$ | $-2$ | $+6$ |
+| $-3$ | $-3$ | $+9$ |
+| $-3$ | $-4$ | $+12$ |
+| $-3$ | $-5$ | $+15$ |
+| $-3$ | $-6$ | $+18$ |
+
+*Voilá!* Prosseguimos na reta numérica e agora vemos porque quando dois números são negativos o valor retornado é positivo. A máxima da multiplicação de números inteiros relativos é:
+
+> Sinais iguais retornam valor positivo e sinais diferentes retornar valor negativo.
