@@ -760,3 +760,20 @@ Se o expoente for zero e a base for diferente de zero, o resultado sempre será 
 $(+5)^0 = 1$ \
 $(-3)^0 = 1$ \
 
+Mas por que o resultado de uma potenciação cujo expoente é zero e a base é diferente de zero tem como resultado o valor um? Para entender isso, vamos fazer a prova real com base na divisão e não somente na multiplicação. Vejamos um exemplo cuja base é $5$.
+
+Sabemos de $5^3$ é $5x5x5$ cujo resultado é $125$. \
+Da mesma forma, sabemos que $5^2$ é $5x5$ e o resultado é $25$ \
+Continuando nossa progressão, $5^1$ é somente o $5$ sem sequer precisarmos de uma cálculo de multiplicação como fizemos com as potenciações anteriores.
+Mas $5^0$ é algo que a principio não faz nenhum sentido. Uma base $5$ sem expoente sequer deveria existir, então com se chagou ao $1$?  É agora que vamos ver a progressão usando a divisão.
+
+Observe o que acontece com as potências de $5$ quando o expoente diminui:
+
+| Potência | Divisão | Resultado |
+| :--- | :--- | :--- |
+| $5^3$ | --- | $125$ |
+| $5^2$ | $125 ÷ 5$ | $25$ |
+| $5^1$ | $25 ÷ 5$ | $5$ |
+| $5^0$ | $5 ÷ 5$ | $1$ |
+
+Como $5÷5=1$, então $ 5^0=1$. A matemática segue o padrão: a cada passo que o expoente desce, dividimos o resultado pela base. Se o resultado fosse $0$, a lógica quebraria!
