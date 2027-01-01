@@ -753,3 +753,10 @@ Isso pode ser perfeitamente representado por uma expressão de potenciação $(a
 - `p` é a potência - o resultado final da equação.
 
 Podemos representar $2 x 2 x 2 x 2$ como $2^4 = 16$.
+
+Na potência é importante observar o sinal da base e o expoente. 
+Se o expoente for zero e a base for diferente de zero, o resultado sempre será 1. Vejamos.
+
+$(+5)^0 = 1$ \
+$(-3)^0 = 1$ \
+
