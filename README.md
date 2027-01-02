@@ -755,6 +755,8 @@ Isso pode ser perfeitamente representado por uma expressão de potenciação $(a
 Podemos representar $2 x 2 x 2 x 2$ como $2^4 = 16$.
 
 Na potência é importante observar o sinal da base e o expoente. 
+
+##### Expoente elevado a $1$
 Se o expoente for zero e a base for diferente de zero, o resultado sempre será 1. Vejamos.
 
 $(+5)^0 = 1$ \
@@ -777,3 +779,16 @@ Observe o que acontece com as potências de $5$ quando o expoente diminui:
 | $5^0$ | $5 ÷ 5$ | $1$ |
 
 Como $5÷5=1$, então $ 5^0=1$. A matemática segue o padrão: a cada passo que o expoente desce, dividimos o resultado pela base. Se o resultado fosse $0$, a lógica quebraria!
+
+##### Potência com base e expoente positivo
+
+Caso a potenciação tenha base e expoente positivo o resultado da potência sempre será positivo.
+
+$(+2)^5 = 32$ \
+$(+4)^3 = 64$ \
+
+##### Potência com base positiva e expoente negativo
+
+Aqui existe uma regra. Se o expoente negativo for um número par o resultado será positivo e caso o expoente for um número impar o resultado será negativo. Vamos ver o por quê.
+
+Observe o cálculo $(5)^3$. 
