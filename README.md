@@ -734,7 +734,7 @@ $2 x 1 x 3 x 2 x 4 = 48$ e então contamos a quantidade de números negativos da
 
 Vamos a mais um exemplo:
 
-$(-3) x (-1) x (+2) x (-3) x (-1) x (44)$
+$(-3) x (-1) x (+2) x (-3) x (-1) x (4)$
 
 Desta vez faremos o cálculo dos módulos independentemente dos sinais.
 
