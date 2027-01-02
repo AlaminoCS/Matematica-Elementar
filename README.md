@@ -787,8 +787,29 @@ Caso a potenciação tenha base e expoente positivo o resultado da potência sem
 $(+2)^5 = 32$ \
 $(+4)^3 = 64$ \
 
-##### Potência com base positiva e expoente negativo
+##### Potência com base negativa e expoente positivo
 
-Aqui existe uma regra. Se o expoente negativo for um número par o resultado será positivo e caso o expoente for um número impar o resultado será negativo. Vamos ver o por quê.
+Aqui existe uma regra. Se a base negativa for um número par o resultado será positivo e caso a base for um número impar o resultado será negativo. Vamos ver o por quê.
 
-Observe o cálculo $(5)^3$. 
+Imagine que vamos calcular a potência de $(-5)^3$. Essa expressão, como se sabe, é $(-5) x (-5) x (-5)$.
+Vamos resolver passo a passo: 
+- Primeiro, os dois primeiros módulos. $(-5) x (-5) = (+25)$.
+  - Lembra da regra de sinais para multiplicação? Aqui temos dois sinais negativos, portanto o resultado será positivo.
+- Segundo, o resultado do cálculo dos dois primeiros módulos multiplicado pelo terceiro módulo. $(+25) x (-5) = (-125)$.
+  - Aqui a regra de sinais da multiplicação continua valendo. Um módulo com sinal positivo e outro com sinal negativo resulta em valor negativo.
+ 
+Portanto o resultado da expressão $(-5)^3 = (-125)$
+
+Dessa forma, fica claro os motivos pela qual se uma expressão cuja base seja negativa e o expoente seja par o valor da potência seja positivo.
+
+Vamos calcular a expressão $(-3)^4$. Essa expressão, omo se sabe, é $(-4) x (-4) x (-4) x (-4)$.
+Novamente, vamos resolver passo a passo:
+- $(-4) x (-4) = (+16)$
+  - Quando os sinais dos fatores são iguais o sinal do produto é positivo.
+- $(+16) x (-4) = (-64)$
+  - Quando os sinais dos fatores são diferentes o sinal do produto é negativo.
+- $(-64) x (-4) = (+256)$
+  - Quando os sinais dos fatores são iguais o sinal do produto é positivo. 
+
+Portanto, o valor da potência de $(-4)^4 = (+256)$.
+
