@@ -778,14 +778,14 @@ Observe o que acontece com as potências de $5$ quando o expoente diminui:
 | $5^1$ | $25 ÷ 5$ | $5$ |
 | $5^0$ | $5 ÷ 5$ | $1$ |
 
-Como $5÷5=1$, então $ 5^0=1$. A matemática segue o padrão: a cada passo que o expoente desce, dividimos o resultado pela base. Se o resultado fosse $0$, a lógica quebraria!
+Como $5÷5=1$, então $5^0=1$. A matemática segue o padrão: a cada passo que o expoente desce, dividimos o resultado pela base. Se o resultado fosse $0$, a lógica quebraria!
 
 ##### Potência com base e expoente positivo
 
 Caso a potenciação tenha base e expoente positivo o resultado da potência sempre será positivo.
 
 $(+2)^5 = 32$ \
-$(+4)^3 = 64$ \
+$(+4)^3 = 64$ 
 
 ##### Potência com base negativa e expoente positivo
 
